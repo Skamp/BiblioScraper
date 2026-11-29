@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-11-28T16:31:25.039110';
+const scrapeTimestamp = '2026-11-29T16:39:09.970180';
 const coursesData = [
     {
         "library_id": "1",
@@ -37,7 +37,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca Camp de l'Arpa - Caterina Albert",
-        "courses_found": 11,
+        "courses_found": 10,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -58,10 +58,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de Còmic infantil (9-12 anys)",
                 "date": "Dilluns 19 d'octubre (17:30-18:30 h) | Dilluns 16 de novembre (17:30-18:30 h) | Dilluns 18 de gener (17:30-18:30 h) | Dilluns 15 de febrer (17:30-18:30 h) | Dilluns 15 de març (17:30-18:30 h) | Dilluns 19 d'abril (17:30-18:30 h) | Dilluns 17 de maig (17:30-18:30 h)"
-            },
-            {
-                "title": "EstàsOn - Simetria i reflexió, experimentem amb miralls! (9 a 12 anys)",
-                "date": "Dissabte 28 de novembre (11:00-13:00 h)"
             },
             {
                 "title": "EstàsOn - Les científiques canvien el món! (9 a 12 anys)",
@@ -137,7 +133,7 @@ const coursesData = [
     {
         "library_id": "13",
         "library_name": "Biblioteca El Carmel-Juan Marsé",
-        "courses_found": 8,
+        "courses_found": 7,
         "courses": [
             {
                 "title": "Club de lectura de novel·la barcelonina",
@@ -162,10 +158,6 @@ const coursesData = [
             {
                 "title": "EstàsOn - La música: de lona a loïda (6 a 8 anys)",
                 "date": "Dimarts 15 de desembre (17:30-19:30 h)"
-            },
-            {
-                "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
-                "date": "Divendres 18 de desembre (17:30-19:30 h)"
             },
             {
                 "title": "Literatura en Trànsit. Itineraris literaris als parcs.  Passeig pel Turó del Carmel",
@@ -260,15 +252,11 @@ const coursesData = [
     {
         "library_id": "2",
         "library_name": "Biblioteca Francesca Bonnemaison",
-        "courses_found": 2,
+        "courses_found": 1,
         "courses": [
             {
                 "title": "Club de lectura puntual. Terror en femení.",
                 "date": "Dijous 1 d'octubre (18:30-20:00 h) | Dijous 5 de novembre (18:30-20:00 h) | Dijous 3 de desembre (18:30-20:00 h)"
-            },
-            {
-                "title": "EstàsOn - Dins lunivers explorant estrelles i galàxies! (9 a 12 anys)",
-                "date": "Dissabte 28 de novembre (11:00-13:00 h)"
             }
         ]
     },
@@ -421,7 +409,7 @@ const coursesData = [
     {
         "library_id": "42",
         "library_name": "Biblioteca Joan Miró",
-        "courses_found": 5,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura puntual. T'atreveixes amb Proust? (3a part)",
@@ -434,10 +422,6 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dimecres 21 d'octubre (18:30-20:00 h) | Dimecres 18 de novembre (18:30-20:00 h) | Dimecres 16 de desembre (18:30-20:00 h) | Dimecres 20 de gener (18:30-20:00 h) | Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 17 de març (18:30-20:00 h) | Dimecres 21 d'abril (18:30-20:00 h) | Dimecres 19 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "EstàsOn - Descobrim les propietats dels material (9 a 12 anys)",
-                "date": "Dissabte 28 de novembre (10:00-12:00 h)"
             },
             {
                 "title": "Club de lectura puntual. Tatreveixes amb Proust? (4a part)",
@@ -920,7 +904,7 @@ const coursesData = [
     {
         "library_id": "23",
         "library_name": "Biblioteca Xavier Benguerel",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -933,10 +917,6 @@ const coursesData = [
             {
                 "title": "Atrapallibres. Club de lectura infantil",
                 "date": "Dimecres 7 d'octubre (17:30-18:30 h) | Dimarts 3 de novembre (17:30-18:30 h) | Dimecres 13 de gener (17:30-18:30 h) | Dimecres 3 de febrer (17:30-18:30 h) | Dimecres 3 de març (17:30-18:30 h) | Dimecres 7 d'abril (17:30-18:30 h)"
-            },
-            {
-                "title": "Sant Martí, barri a barri. La Vila Olímpica: quan Barcelona es va trobar amb la mar",
-                "date": "Dissabte 28 de novembre (10:00-13:00 h)"
             },
             {
                 "title": "Taller Catalunya Abstracta: Cinema viu (+7 anys).",
