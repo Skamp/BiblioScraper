@@ -1,9 +1,9 @@
-const scrapeTimestamp = '2026-11-29T16:39:09.970180';
+const scrapeTimestamp = '2026-11-30T20:41:11.848233';
 const coursesData = [
     {
         "library_id": "1",
         "library_name": "Biblioteca Barceloneta-La Fraternitat",
-        "courses_found": 2,
+        "courses_found": 3,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell bàsic)",
@@ -12,6 +12,10 @@ const coursesData = [
             {
                 "title": "Club de lectura. Lletres de Mèxic",
                 "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura Teatre Lliure. Relíquia",
+                "date": "Dissabte 27 de febrer (17:00-18:30 h) | Dimarts 9 de març (18:30-20:00 h)"
             }
         ]
     },
@@ -263,7 +267,7 @@ const coursesData = [
     {
         "library_id": "46",
         "library_name": "Biblioteca Gabriel García Márquez",
-        "courses_found": 3,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura de literatura llatinoamericana del segle XXI",
@@ -276,6 +280,10 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dijous 22 d'octubre (18:30-20:00 h) | Dijous 26 de novembre (18:30-20:00 h) | Dijous 28 de gener (18:30-20:00 h) | Dijous 25 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 22 d'abril (18:30-20:00 h) | Dijous 27 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "\"Las que no hicieron boom\"",
+                "date": "Dimecres 3 de febrer (18:30-20:00 h) | Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 24 de febrer (18:30-20:00 h) | Dimecres 3 de març (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h)"
             }
         ]
     },
