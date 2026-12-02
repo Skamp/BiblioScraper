@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-11-30T20:41:11.848233';
+const scrapeTimestamp = '2026-12-02T05:15:33.230921';
 const coursesData = [
     {
         "library_id": "1",
@@ -137,7 +137,7 @@ const coursesData = [
     {
         "library_id": "13",
         "library_name": "Biblioteca El Carmel-Juan Marsé",
-        "courses_found": 7,
+        "courses_found": 6,
         "courses": [
             {
                 "title": "Club de lectura de novel·la barcelonina",
@@ -154,10 +154,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de còmic",
                 "date": "Dijous 17 de setembre (18:00-19:00 h) | Dijous 15 d'octubre (18:00-19:00 h) | Dijous 19 de novembre (18:00-19:00 h) | Dimecres 16 de desembre (18:00-19:00 h) | Dijous 21 de gener (18:00-19:00 h) | Dijous 18 de febrer (18:00-19:00 h) | Dijous 18 de març (18:00-19:00 h) | Dijous 15 d'abril (18:00-19:00 h) | Dijous 20 de maig (18:00-19:00 h) | Dijous 17 de juny (18:00-19:00 h) | Dijous 15 de juliol (18:00-19:00 h)"
-            },
-            {
-                "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
-                "date": "Dimarts 1 de desembre (17:30-19:30 h)"
             },
             {
                 "title": "EstàsOn - La música: de lona a loïda (6 a 8 anys)",
@@ -336,7 +332,7 @@ const coursesData = [
     {
         "library_id": "15",
         "library_name": "Biblioteca Horta-Can Mariner",
-        "courses_found": 2,
+        "courses_found": 3,
         "courses": [
             {
                 "title": "Club de lectura llegir el teatre",
@@ -345,6 +341,10 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dijous 15 d'octubre (12:00-13:30 h) | Dijous 19 de novembre (12:00-13:30 h) | Dijous 17 de desembre (12:00-13:30 h) | Dijous 18 de febrer (12:00-13:30 h) | Dijous 18 de març (12:00-13:30 h) | Dijous 22 d'abril (12:00-13:30 h) | Dijous 20 de maig (12:00-13:30 h)"
+            },
+            {
+                "title": "Club de lectura Teatre Lliure. Enric IV",
+                "date": "Dimarts 4 de maig (19:00-21:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
             }
         ]
     },
@@ -386,12 +386,8 @@ const coursesData = [
     {
         "library_id": "11",
         "library_name": "Biblioteca Jaume Fuster",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
-            {
-                "title": "Club de lectura infantil. Còmic debat",
-                "date": "Dimecres 4 de febrer (17:30-18:30 h) | Dimecres 4 de març (17:30-18:30 h) | Dimecres 8 d'abril (17:30-18:30 h) | Dimecres 7 d'octubre (17:30-18:30 h) | Dimecres 4 de novembre (17:30-18:30 h) | Dimecres 2 de desembre (17:30-18:30 h)"
-            },
             {
                 "title": "Obrador. Disparadors de la creativitat",
                 "date": "Dijous 3 de desembre (18:30-20:00 h) | Dijous 10 de desembre (18:30-20:00 h) | Dijous 17 de desembre (18:30-20:00 h)"
@@ -629,7 +625,7 @@ const coursesData = [
     {
         "library_id": "24",
         "library_name": "Biblioteca Poblenou-Manuel Arranz",
-        "courses_found": 7,
+        "courses_found": 6,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell bàsic)",
@@ -650,10 +646,6 @@ const coursesData = [
             {
                 "title": "Atreveix-te amb els llibres. Club de lectura infantil",
                 "date": "Divendres 2 d'octubre (17:30-18:30 h) | Divendres 6 de novembre (17:30-18:30 h) | Divendres 8 de gener (17:30-18:30 h) | Divendres 5 de febrer (17:30-18:30 h) | Divendres 5 de març (17:30-18:30 h) | Divendres 2 d'abril (17:30-18:30 h) | Divendres 7 de maig (17:30-18:30 h)"
-            },
-            {
-                "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
-                "date": "Dimarts 1 de desembre (17:30-19:30 h)"
             },
             {
                 "title": "EstàsOn - Laventura del mag Martí (6 a 8 anys)",
@@ -759,15 +751,11 @@ const coursesData = [
     {
         "library_id": "47",
         "library_name": "Biblioteca Sarrià  J. V. Foix",
-        "courses_found": 5,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura puntual. Tres mirades, una llengua: Arderiu, Bonet i Foix.",
                 "date": "Dijous 8 d'octubre (18:30-20:00 h) | Dijous 5 de novembre (18:30-20:00 h) | Dijous 3 de desembre (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura puntual. Literatura i IA.",
-                "date": "Dimecres 7 d'octubre (18:30-20:00 h) | Dimecres 4 de novembre (18:30-20:00 h) | Dimecres 2 de desembre (18:30-20:00 h)"
             },
             {
                 "title": "Atreveix-te amb els llibres (6 a 8 anys)",
@@ -839,7 +827,7 @@ const coursesData = [
     {
         "library_id": "9",
         "library_name": "Biblioteca Vapor Vell",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -852,10 +840,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de llengua anglesa",
                 "date": "Dimecres 21 d'octubre (19:00-20:30 h) | Dimecres 18 de novembre (19:00-20:30 h) | Dimecres 20 de gener (19:00-20:30 h) | Dimecres 17 de febrer (19:00-20:30 h) | Dimecres 17 de març (19:00-20:30 h) | Dimecres 21 d'abril (19:00-20:30 h) | Dimecres 19 de maig (19:00-20:30 h)"
-            },
-            {
-                "title": "EstàsOn - STEAM fantàstic (9 a 12 anys)",
-                "date": "Dimarts 1 de desembre (17:30-19:30 h)"
             },
             {
                 "title": "EstàsOn - Exploradors del cel, crea la teva constel·lació! (6 a 8 anys)",
@@ -912,7 +896,7 @@ const coursesData = [
     {
         "library_id": "23",
         "library_name": "Biblioteca Xavier Benguerel",
-        "courses_found": 5,
+        "courses_found": 6,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -933,6 +917,10 @@ const coursesData = [
             {
                 "title": "Taller Catalunya Abstracta: Cinema viu (+7 anys).",
                 "date": "Dijous 10 de desembre (17:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura Teatre Lliure. Rocco i els seus germans",
+                "date": "Dissabte 22 de maig (18:30-20:00 h) | Dijous 17 de juny (18:30-20:00 h)"
             }
         ]
     },
