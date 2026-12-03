@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-02T05:15:33.230921';
+const scrapeTimestamp = '2026-12-03T09:39:48.420291';
 const coursesData = [
     {
         "library_id": "1",
@@ -118,12 +118,8 @@ const coursesData = [
     {
         "library_id": "40",
         "library_name": "Biblioteca Collserola - Josep Miracle",
-        "courses_found": 3,
+        "courses_found": 2,
         "courses": [
-            {
-                "title": "EstàsOn - La música: de lona a loïda (6 a 8 anys)",
-                "date": "Dimecres 2 de desembre (17:30-19:30 h)"
-            },
             {
                 "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
                 "date": "Dimecres 9 de desembre (17:30-19:30 h)"
@@ -168,12 +164,8 @@ const coursesData = [
     {
         "library_id": "35",
         "library_name": "Biblioteca El Clot - Josep Benet",
-        "courses_found": 4,
+        "courses_found": 3,
         "courses": [
-            {
-                "title": "Club de lectura puntual. El dol i l'elaboració de la pèrdua.",
-                "date": "Dijous 1 d'octubre (18:30-20:00 h) | Dijous 5 de novembre (18:30-20:00 h) | Dijous 3 de desembre (18:30-20:00 h)"
-            },
             {
                 "title": "Club de lectura llegir el teatre",
                 "date": "Dimarts 27 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 26 de gener (18:30-20:00 h) | Dimarts 23 de febrer (18:30-20:00 h) | Dimarts 27 d'abril (18:30-20:00 h) | Dimarts 25 de maig (18:30-20:00 h)"
@@ -255,8 +247,8 @@ const coursesData = [
         "courses_found": 1,
         "courses": [
             {
-                "title": "Club de lectura puntual. Terror en femení.",
-                "date": "Dijous 1 d'octubre (18:30-20:00 h) | Dijous 5 de novembre (18:30-20:00 h) | Dijous 3 de desembre (18:30-20:00 h)"
+                "title": "Taller de dibuix (Hormigas S.A.)",
+                "date": "Dilluns 14 de desembre (17:30-18:30 h)"
             }
         ]
     },
@@ -555,7 +547,7 @@ const coursesData = [
     {
         "library_id": "18",
         "library_name": "Biblioteca Nou Barris - Aurora Díaz Plaja",
-        "courses_found": 10,
+        "courses_found": 9,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell mitjà)",
@@ -584,10 +576,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de llengua catalana (nivell superior)",
                 "date": "Dilluns 5 d'octubre (18:30-19:30 h) | Dilluns 9 de novembre (18:30-19:30 h) | Dilluns 11 de gener (18:30-19:30 h) | Dilluns 8 de febrer (18:30-19:30 h) | Dilluns 8 de març (18:30-19:30 h) | Dilluns 12 d'abril (18:30-19:30 h) | Dilluns 10 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Lletra petita. El racó dels pares. Sessió de música en família (1 a 3 anys)",
-                "date": "Dimecres 2 de desembre (11:00-12:00 h)"
             },
             {
                 "title": "Lletra Petita  Tallers de Descoberta - Fem un guarniment nadalenc (4 a 9 anys)",
@@ -751,12 +739,8 @@ const coursesData = [
     {
         "library_id": "47",
         "library_name": "Biblioteca Sarrià  J. V. Foix",
-        "courses_found": 4,
+        "courses_found": 3,
         "courses": [
-            {
-                "title": "Club de lectura puntual. Tres mirades, una llengua: Arderiu, Bonet i Foix.",
-                "date": "Dijous 8 d'octubre (18:30-20:00 h) | Dijous 5 de novembre (18:30-20:00 h) | Dijous 3 de desembre (18:30-20:00 h)"
-            },
             {
                 "title": "Atreveix-te amb els llibres (6 a 8 anys)",
                 "date": "Divendres 27 de novembre (18:00-19:00 h) | Divendres 18 de desembre (18:00-19:00 h) | Divendres 29 de gener (18:00-19:00 h) | Divendres 26 de febrer (18:00-19:00 h) | Divendres 2 d'abril (18:00-19:00 h) | Divendres 7 de maig (18:00-19:00 h)"
