@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-03T09:39:48.420291';
+const scrapeTimestamp = '2026-12-04T16:33:59.040765';
 const coursesData = [
     {
         "library_id": "1",
@@ -41,7 +41,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca Camp de l'Arpa - Caterina Albert",
-        "courses_found": 10,
+        "courses_found": 12,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -82,6 +82,14 @@ const coursesData = [
             {
                 "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
                 "date": "Dimarts 22 de desembre (17:00-19:00 h)"
+            },
+            {
+                "title": "FM Taller de reparació de roba",
+                "date": "Dissabte 12 de desembre (10:30-12:00 h)"
+            },
+            {
+                "title": "FM Taller de collage de postals nadalenques amb collage",
+                "date": "Dijous 17 de desembre (17:30-19:00 h)"
             }
         ]
     },
@@ -301,7 +309,7 @@ const coursesData = [
     {
         "library_id": "14",
         "library_name": "Biblioteca Guinardó-Mercè Rodoreda",
-        "courses_found": 4,
+        "courses_found": 6,
         "courses": [
             {
                 "title": "Club de lectura de poesia",
@@ -318,6 +326,14 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Resistir barbàries, construir humanitat",
                 "date": "Dimecres 14 d'octubre (18:30-20:00 h) | Dimecres 28 d'octubre (18:00-20:00 h) | Dimecres 11 de novembre (18:30-20:00 h) | Dimecres 16 de desembre (18:30-20:00 h)"
+            },
+            {
+                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
+                "date": "Dijous 7 de gener (17:30-19:30 h)"
+            },
+            {
+                "title": "EstàsOn. Crea la teva postal lluminosa! (9 a 12 anys)",
+                "date": "Divendres 8 de gener (17:30-19:30 h)"
             }
         ]
     },
@@ -381,10 +397,6 @@ const coursesData = [
         "courses_found": 5,
         "courses": [
             {
-                "title": "Obrador. Disparadors de la creativitat",
-                "date": "Dijous 3 de desembre (18:30-20:00 h) | Dijous 10 de desembre (18:30-20:00 h) | Dijous 17 de desembre (18:30-20:00 h)"
-            },
-            {
                 "title": "Club de lectura general.",
                 "date": "Dimecres 14 d'octubre (18:30-19:30 h) | Dimecres 11 de novembre (18:30-19:30 h) | Dimecres 9 de desembre (18:30-19:30 h) | Dimecres 10 de febrer (18:30-19:30 h) | Dimecres 3 de març (18:30-19:30 h) | Dimecres 14 d'abril (18:30-19:30 h) | Dimecres 12 de maig (18:30-19:30 h)"
             },
@@ -399,6 +411,10 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Lectures de Japó i Corea",
                 "date": "Dijous 8 d'abril (18:30-20:00 h) | Dijous 6 de maig (18:30-20:00 h) | Dijous 3 de juny (18:30-20:00 h)"
+            },
+            {
+                "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
+                "date": "Dilluns 4 de gener (17:30-19:30 h)"
             }
         ]
     },
@@ -420,7 +436,7 @@ const coursesData = [
                 "date": "Dimecres 21 d'octubre (18:30-20:00 h) | Dimecres 18 de novembre (18:30-20:00 h) | Dimecres 16 de desembre (18:30-20:00 h) | Dimecres 20 de gener (18:30-20:00 h) | Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 17 de març (18:30-20:00 h) | Dimecres 21 d'abril (18:30-20:00 h) | Dimecres 19 de maig (18:30-20:00 h)"
             },
             {
-                "title": "Club de lectura puntual. Tatreveixes amb Proust? (4a part)",
+                "title": "Club de lectura puntual. Tatreveixes amb Proust? (quarta part)",
                 "date": "Dijous 13 de maig (18:30-20:00 h) | Dijous 10 de juny (18:30-20:00 h) | Dijous 15 de juliol (18:30-20:00 h)"
             }
         ]
@@ -508,7 +524,7 @@ const coursesData = [
     {
         "library_id": "43",
         "library_name": "Biblioteca Montserrat Abelló",
-        "courses_found": 8,
+        "courses_found": 11,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -527,10 +543,6 @@ const coursesData = [
                 "date": "Dimarts 27 d'octubre (19:00-20:00 h) | Dimarts 24 de novembre (19:00-20:00 h) | Dimarts 26 de gener (19:00-20:00 h) | Dimarts 23 de febrer (19:00-20:00 h) | Dimarts 30 de març (19:00-20:00 h) | Dimarts 27 d'abril (19:00-20:00 h) | Dimarts 25 de maig (19:00-20:00 h)"
             },
             {
-                "title": "Taller Catalunya Abstracta:animació STOP MOTION (De 8 a 12 anys).",
-                "date": "Dijous 3 de desembre (17:30-19:00 h)"
-            },
-            {
                 "title": "Club Maker",
                 "date": "Dimecres 16 de setembre (17:30-19:30 h) | Dimecres 23 de setembre (17:30-19:30 h) | Dimecres 30 de setembre (17:30-19:30 h) | Dimecres 7 d'octubre (17:30-19:30 h) | Dimecres 14 d'octubre (17:30-19:30 h) | Dimecres 21 d'octubre (17:30-19:30 h) | Dimecres 28 d'octubre (17:30-19:30 h) | Dimecres 4 de novembre (17:30-19:30 h) | Dimecres 11 de novembre (17:30-19:30 h) | Dimecres 18 de novembre (17:30-19:30 h) | Dimecres 25 de novembre (17:30-19:30 h) | Dimecres 2 de desembre (17:30-19:30 h) | Dimecres 9 de desembre (17:30-19:30 h) | Dimecres 16 de desembre (17:30-19:30 h)"
             },
@@ -541,13 +553,29 @@ const coursesData = [
             {
                 "title": "Jugar amb la ciència ficció. Sessió 3: el joc CloudAge (+10 anys)",
                 "date": "Divendres 18 de desembre (17:30-19:30 h)"
+            },
+            {
+                "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
+                "date": "Dilluns 4 de gener (11:00-13:00 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Dames de la ciència ficció (segona edició)",
+                "date": "Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 22 de febrer (18:30-20:00 h) | Dilluns 8 de març (18:30-20:00 h) | Dilluns 26 d'abril (18:30-20:00 h)"
+            },
+            {
+                "title": "Jugar amb la ciència ficció. Sessió 3: el joc CloudAge (+10 anys)",
+                "date": "Divendres 18 de desembre (17:30-19:30 h)"
+            },
+            {
+                "title": "Jugar amb la ciència ficció. Sessió 2 : el joc \"Neotopia\" (+8 anys)",
+                "date": "Divendres 4 de desembre (17:30-19:30 h)"
             }
         ]
     },
     {
         "library_id": "18",
         "library_name": "Biblioteca Nou Barris - Aurora Díaz Plaja",
-        "courses_found": 9,
+        "courses_found": 12,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell mitjà)",
@@ -584,6 +612,18 @@ const coursesData = [
             {
                 "title": "Lletra petita  Sac de Rondalles - La Filomena busca el Tió (6 mesos a 3 anys)",
                 "date": "Dimecres 9 de desembre (17:30-18:30 h)"
+            },
+            {
+                "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
+                "date": "Dimarts 5 de gener (11:00-13:00 h)"
+            },
+            {
+                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
+                "date": "Dilluns 4 de gener (17:30-19:30 h)"
+            },
+            {
+                "title": "EstàsOn. Crea la teva postal lluminosa! (9 a 12 anys)",
+                "date": "Dijous 7 de gener (17:30-19:30 h)"
             }
         ]
     },
@@ -701,7 +741,7 @@ const coursesData = [
     {
         "library_id": "36",
         "library_name": "Biblioteca Sant Gervasi - Joan Maragall",
-        "courses_found": 5,
+        "courses_found": 8,
         "courses": [
             {
                 "title": "Club de lectura de llengua alemanya",
@@ -722,17 +762,33 @@ const coursesData = [
             {
                 "title": "Club de lectura de llengua catalana (nivell bàsic)",
                 "date": "Divendres 2 d'octubre (10:00-11:00 h) | Divendres 6 de novembre (10:00-11:00 h) | Divendres 4 de desembre (10:00-11:00 h) | Divendres 15 de gener (10:00-11:00 h) | Divendres 5 de febrer (10:00-11:00 h) | Divendres 5 de març (10:00-11:00 h) | Divendres 2 d'abril (10:00-11:00 h) | Divendres 7 de maig (10:00-11:00 h) | Divendres 4 de juny (10:00-11:00 h)"
+            },
+            {
+                "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
+                "date": "Dijous 7 de gener (17:30-19:30 h)"
+            },
+            {
+                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
+                "date": "Dimarts 5 de gener (11:00-13:00 h)"
+            },
+            {
+                "title": "EstàsOn. Petits cineastes dhivern. (6 a 8 anys)",
+                "date": "Dilluns 4 de gener (11:00-13:00 h)"
             }
         ]
     },
     {
         "library_id": "3",
         "library_name": "Biblioteca Sant Pau-Santa Creu",
-        "courses_found": 1,
+        "courses_found": 2,
         "courses": [
             {
                 "title": "Club de lectura general.",
                 "date": "Dimecres 14 d'octubre (18:00-19:30 h) | Dimecres 11 de novembre (18:00-19:30 h) | Dimecres 9 de desembre (18:00-19:30 h) | Dimecres 10 de febrer (18:00-19:30 h) | Dimecres 10 de març (18:00-19:30 h) | Dimecres 14 d'abril (18:00-19:30 h) | Dimecres 12 de maig (18:00-19:30 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Els Anys de plom: literatura i presó al Marroc de Hassan II",
+                "date": "Dimecres 7 d'abril (18:30-20:00 h) | Dimecres 5 de maig (18:30-20:00 h) | Dimecres 2 de juny (18:30-20:00 h)"
             }
         ]
     },
@@ -880,7 +936,7 @@ const coursesData = [
     {
         "library_id": "23",
         "library_name": "Biblioteca Xavier Benguerel",
-        "courses_found": 6,
+        "courses_found": 7,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -905,13 +961,17 @@ const coursesData = [
             {
                 "title": "Club de lectura Teatre Lliure. Rocco i els seus germans",
                 "date": "Dissabte 22 de maig (18:30-20:00 h) | Dijous 17 de juny (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Llegim Stephen King",
+                "date": "Dimarts 9 de febrer (18:30-20:00 h) | Dimarts 9 de març (18:30-20:00 h)"
             }
         ]
     },
     {
         "library_id": "26",
         "library_name": "Biblioteca Zona Nord - Mària Sánchez",
-        "courses_found": 5,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura fàcil en castellà",
@@ -920,10 +980,6 @@ const coursesData = [
             {
                 "title": "Espai Gent gran",
                 "date": "Dilluns 7 de setembre (18:00-19:00 h) | Dilluns 14 de setembre (18:00-19:00 h) | Dilluns 21 de setembre (18:00-19:00 h) | Dilluns 28 de setembre (18:00-19:00 h) | Dilluns 5 d'octubre (18:00-19:00 h) | Dilluns 19 d'octubre (18:00-19:00 h) | Dilluns 26 d'octubre (18:00-19:00 h) | Dilluns 2 de novembre (18:00-19:00 h) | Dilluns 9 de novembre (18:00-19:00 h) | Dilluns 16 de novembre (18:00-19:00 h) | Dilluns 23 de novembre (18:00-19:00 h) | Dilluns 30 de novembre (18:00-19:00 h) | Dilluns 14 de desembre (18:00-19:00 h) | Dilluns 11 de gener (18:00-19:00 h) | Dilluns 18 de gener (18:00-19:00 h) | Dilluns 25 de gener (18:00-19:00 h) | Dilluns 1 de febrer (18:00-19:00 h) | Dilluns 8 de febrer (18:00-19:00 h) | Dilluns 15 de febrer (18:00-19:00 h) | Dilluns 22 de febrer (18:00-19:00 h) | Dilluns 1 de març (18:00-19:00 h) | Dilluns 8 de març (18:00-19:00 h) | Dilluns 15 de març (18:00-19:00 h) | Dilluns 5 d'abril (18:00-19:00 h) | Dilluns 12 d'abril (18:00-19:00 h) | Dilluns 19 d'abril (18:00-19:00 h) | Dilluns 26 d'abril (18:00-19:00 h) | Dilluns 3 de maig (18:00-19:00 h) | Dilluns 10 de maig (18:00-19:00 h) | Dilluns 17 de maig (18:00-19:00 h) | Dilluns 24 de maig (18:00-19:00 h) | Dilluns 31 de maig (18:00-19:00 h) | Dilluns 7 de juny (18:00-19:00 h) | Dilluns 14 de juny (18:00-19:00 h) | Dilluns 28 de juny (18:00-19:00 h)"
-            },
-            {
-                "title": "EstàsOn - STEAM fantàstic (9 a 12 anys)",
-                "date": "Dijous 3 de desembre (17:30-19:30 h)"
             },
             {
                 "title": "EstàsOn - Investigadores del mar! (6 a 8 anys)",
