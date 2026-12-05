@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-04T16:33:59.040765';
+const scrapeTimestamp = '2026-12-05T16:43:42.406426';
 const coursesData = [
     {
         "library_id": "1",
@@ -493,7 +493,7 @@ const coursesData = [
     {
         "library_id": "37",
         "library_name": "Biblioteca Montbau-Albert Pérez Baró",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura puntual. 25 anys de Booket",
@@ -508,10 +508,6 @@ const coursesData = [
                 "date": "Dimecres 14 d'octubre (18:30-20:00 h) | Dimecres 11 de novembre (18:30-20:00 h) | Dimecres 13 de gener (18:30-20:00 h) | Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h) | Dimecres 14 d'abril (18:30-20:00 h) | Dimecres 12 de maig (18:30-20:00 h)"
             },
             {
-                "title": "EstàsOn - Simetria i reflexió, experimentem amb miralls! (9 a 12 anys)",
-                "date": "Divendres 4 de desembre (17:30-19:30 h)"
-            },
-            {
                 "title": "EstàsOn - Experimentem amb l'aerodinàmica (6 a 8 anys)",
                 "date": "Divendres 11 de desembre (17:30-19:30 h)"
             },
@@ -524,7 +520,7 @@ const coursesData = [
     {
         "library_id": "43",
         "library_name": "Biblioteca Montserrat Abelló",
-        "courses_found": 11,
+        "courses_found": 9,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -547,10 +543,6 @@ const coursesData = [
                 "date": "Dimecres 16 de setembre (17:30-19:30 h) | Dimecres 23 de setembre (17:30-19:30 h) | Dimecres 30 de setembre (17:30-19:30 h) | Dimecres 7 d'octubre (17:30-19:30 h) | Dimecres 14 d'octubre (17:30-19:30 h) | Dimecres 21 d'octubre (17:30-19:30 h) | Dimecres 28 d'octubre (17:30-19:30 h) | Dimecres 4 de novembre (17:30-19:30 h) | Dimecres 11 de novembre (17:30-19:30 h) | Dimecres 18 de novembre (17:30-19:30 h) | Dimecres 25 de novembre (17:30-19:30 h) | Dimecres 2 de desembre (17:30-19:30 h) | Dimecres 9 de desembre (17:30-19:30 h) | Dimecres 16 de desembre (17:30-19:30 h)"
             },
             {
-                "title": "Jugar amb la ciència ficció. Sessió 2 : el joc \"Neotopia\" (+8 anys)",
-                "date": "Divendres 4 de desembre (17:30-19:30 h)"
-            },
-            {
                 "title": "Jugar amb la ciència ficció. Sessió 3: el joc CloudAge (+10 anys)",
                 "date": "Divendres 18 de desembre (17:30-19:30 h)"
             },
@@ -565,10 +557,6 @@ const coursesData = [
             {
                 "title": "Jugar amb la ciència ficció. Sessió 3: el joc CloudAge (+10 anys)",
                 "date": "Divendres 18 de desembre (17:30-19:30 h)"
-            },
-            {
-                "title": "Jugar amb la ciència ficció. Sessió 2 : el joc \"Neotopia\" (+8 anys)",
-                "date": "Divendres 4 de desembre (17:30-19:30 h)"
             }
         ]
     },
@@ -1000,12 +988,8 @@ const coursesData = [
     {
         "library_id": "48",
         "library_name": "Cibernàrium Nou Barris",
-        "courses_found": 3,
+        "courses_found": 2,
         "courses": [
-            {
-                "title": "EstàsOn - STEAM fantàstic (9 a 12 anys)",
-                "date": "Divendres 4 de desembre (17:00-19:00 h)"
-            },
             {
                 "title": "EstàsOn - Investigadores del mar! (6 a 8 anys)",
                 "date": "Divendres 11 de desembre (17:00-19:00 h)"
