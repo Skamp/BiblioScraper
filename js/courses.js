@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-06T16:44:15.882458';
+const scrapeTimestamp = '2026-12-07T21:14:59.293467';
 const coursesData = [
     {
         "library_id": "1",
@@ -493,7 +493,7 @@ const coursesData = [
     {
         "library_id": "37",
         "library_name": "Biblioteca Montbau-Albert Pérez Baró",
-        "courses_found": 5,
+        "courses_found": 8,
         "courses": [
             {
                 "title": "Club de lectura puntual. 25 anys de Booket",
@@ -514,6 +514,18 @@ const coursesData = [
             {
                 "title": "Literatura en Trànsit. Itineraris literaris als parcs.  Passeig per la Vall dHebron / la Clota",
                 "date": "Dissabte 12 de desembre (11:00-12:30 h)"
+            },
+            {
+                "title": "BCN NEGRA 2027. Taller de descoberta: converteix-te en detectiu amb Corbin Crow (De 10 a 14 anys).",
+                "date": "Divendres 12 de febrer (17:30-19:00 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Llegim \"Joc de silenci\", amb Gil Pratosobrerroca.",
+                "date": "Dimarts 13 d'abril (18:30-20:00 h)"
+            },
+            {
+                "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
+                "date": "Divendres 18 de desembre (17:30-19:30 h)"
             }
         ]
     },
@@ -714,7 +726,7 @@ const coursesData = [
     {
         "library_id": "6",
         "library_name": "Biblioteca Sant Antoni-Joan Oliver",
-        "courses_found": 2,
+        "courses_found": 3,
         "courses": [
             {
                 "title": "Club de lectura de novel·la negra",
@@ -723,13 +735,17 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dimarts 27 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 26 de gener (18:30-20:00 h) | Dimarts 23 de febrer (18:30-20:00 h) | Dimarts 30 de març (18:30-20:00 h) | Dimarts 27 d'abril (18:30-20:00 h) | Dimarts 25 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura puntual: Especial BCNegra 27. Llegim \"Emma i Lola\", amb Quico Vilaró.",
+                "date": "Dimarts 9 de febrer (18:30-20:00 h)"
             }
         ]
     },
     {
         "library_id": "36",
         "library_name": "Biblioteca Sant Gervasi - Joan Maragall",
-        "courses_found": 8,
+        "courses_found": 9,
         "courses": [
             {
                 "title": "Club de lectura de llengua alemanya",
@@ -762,6 +778,10 @@ const coursesData = [
             {
                 "title": "EstàsOn. Petits cineastes dhivern. (6 a 8 anys)",
                 "date": "Dilluns 4 de gener (11:00-13:00 h)"
+            },
+            {
+                "title": "EstàsOn. Un nadal en Stop Motion! (9 a 12 anys)",
+                "date": "Divendres 8 de gener (17:30-19:30 h)"
             }
         ]
     },
