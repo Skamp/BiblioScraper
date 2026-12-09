@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-08T19:56:20.757605';
+const scrapeTimestamp = '2026-12-09T22:58:59.420598';
 const coursesData = [
     {
         "library_id": "1",
@@ -41,7 +41,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca Camp de l'Arpa - Caterina Albert",
-        "courses_found": 12,
+        "courses_found": 13,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -90,6 +90,10 @@ const coursesData = [
             {
                 "title": "FM Taller de collage de postals nadalenques amb collage",
                 "date": "Dijous 17 de desembre (17:30-19:00 h)"
+            },
+            {
+                "title": "Visions de la Ciència. Un cervell ple de prejudicis: com desmuntar les nostres trampes mentals",
+                "date": "Dimecres 24 de febrer (18:30-20:00 h)"
             }
         ]
     },
@@ -172,7 +176,7 @@ const coursesData = [
     {
         "library_id": "35",
         "library_name": "Biblioteca El Clot - Josep Benet",
-        "courses_found": 3,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura llegir el teatre",
@@ -185,6 +189,10 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Petites editorials, grans projectes (2026-27)",
                 "date": "Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h) | Dimecres 14 d'abril (18:30-20:00 h) | Dimecres 12 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Visions de la Ciència. Anatomia d'una decisió: què passa realment dins el teu cervell?",
+                "date": "Dimarts 16 de febrer (18:30-20:00 h)"
             }
         ]
     },
@@ -516,7 +524,7 @@ const coursesData = [
                 "date": "Dissabte 12 de desembre (11:00-12:30 h)"
             },
             {
-                "title": "BCN NEGRA 2027. Taller de descoberta: converteix-te en detectiu amb Corbin Crow (De 10 a 14 anys).",
+                "title": "BCN NEGRA 2027. Taller de descoberta: converteix-te en detectiu amb Corbin Crow (De 9 a 12 anys).",
                 "date": "Divendres 12 de febrer (17:30-19:00 h)"
             },
             {
@@ -695,7 +703,7 @@ const coursesData = [
     {
         "library_id": "5",
         "library_name": "Biblioteca Sagrada Família-Josep M. Ainaud de Lasa",
-        "courses_found": 6,
+        "courses_found": 7,
         "courses": [
             {
                 "title": "Taller de descoberta \"Les invisibles\". Frances Gabe i la robot. (5 a 10 anys)",
@@ -720,6 +728,10 @@ const coursesData = [
             {
                 "title": "Club de lectura de ciència",
                 "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 20 de gener (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Visions de la Ciència. L'art d'avançar: plasticitat cerebral i feedback constructiu",
+                "date": "Dimarts 9 de març (18:30-20:00 h)"
             }
         ]
     },
@@ -902,7 +914,7 @@ const coursesData = [
     {
         "library_id": "12",
         "library_name": "Biblioteca Vila de Gràcia - Rosa M. Arquimbau",
-        "courses_found": 4,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell bàsic)",
@@ -919,6 +931,10 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Visions de la Ciència. Cervell 2.0: realitat augmentada en un futur digital",
+                "date": "Dimarts 2 de març (18:30-20:00 h)"
             }
         ]
     },
