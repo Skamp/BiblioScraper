@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-09T22:58:59.420598';
+const scrapeTimestamp = '2026-12-11T00:55:27.918984';
 const coursesData = [
     {
         "library_id": "1",
@@ -41,7 +41,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca Camp de l'Arpa - Caterina Albert",
-        "courses_found": 13,
+        "courses_found": 12,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -70,10 +70,6 @@ const coursesData = [
             {
                 "title": "EstàsOn - Desafiant la física (6 a 8 anys)",
                 "date": "Dissabte 19 de desembre (11:00-13:00 h)"
-            },
-            {
-                "title": "FM Taller de costura bàsica, creació d'una bossa de mà",
-                "date": "Dimecres 9 de desembre (16:30-19:30 h) | Dijous 10 de desembre (16:30-19:30 h) | Dilluns 14 de desembre (16:30-19:30 h) | Dimarts 15 de desembre (16:30-19:30 h)"
             },
             {
                 "title": "FM Taller dornaments nadalencs amb texans reutilitzats",
@@ -133,12 +129,12 @@ const coursesData = [
         "courses_found": 2,
         "courses": [
             {
-                "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
-                "date": "Dimecres 9 de desembre (17:30-19:30 h)"
-            },
-            {
                 "title": "Club de lectura puntual. The dancing book club",
                 "date": "Dissabte 30 de gener (11:00-13:00 h) | Dissabte 20 de febrer (11:00-13:00 h) | Dissabte 20 de març (11:00-13:00 h) | Dissabte 3 d'abril (11:00-13:00 h) | Dissabte 24 d'abril (11:00-13:00 h)"
+            },
+            {
+                "title": "Club de lectura jove. Literatura contemporània per entendre una mica més el món (edició març - maig)",
+                "date": "Dissabte 6 de març (11:00-12:30 h) | Dissabte 24 d'abril (11:00-12:30 h) | Dissabte 22 de maig (11:00-12:30 h)"
             }
         ]
     },
@@ -260,11 +256,15 @@ const coursesData = [
     {
         "library_id": "2",
         "library_name": "Biblioteca Francesca Bonnemaison",
-        "courses_found": 1,
+        "courses_found": 2,
         "courses": [
             {
                 "title": "Taller de dibuix (Hormigas S.A.)",
                 "date": "Dilluns 14 de desembre (17:30-18:30 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Aurèlia Muñoz. Ens  La puntada subversiva",
+                "date": "Dijous 11 de març (18:30-20:00 h) | Dijous 8 d'abril (18:00-20:00 h)"
             }
         ]
     },
@@ -429,12 +429,8 @@ const coursesData = [
     {
         "library_id": "42",
         "library_name": "Biblioteca Joan Miró",
-        "courses_found": 4,
+        "courses_found": 3,
         "courses": [
-            {
-                "title": "Club de lectura puntual. T'atreveixes amb Proust? (3a part)",
-                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 12 de novembre (18:30-20:00 h) | Dijous 10 de desembre (18:30-20:00 h)"
-            },
             {
                 "title": "Club de lectura de llengua francesa",
                 "date": "Dilluns 19 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 11 de gener (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 8 de març (18:30-20:00 h) | Dilluns 12 d'abril (18:30-20:00 h) | Dilluns 10 de maig (18:30-20:00 h)"
@@ -583,7 +579,7 @@ const coursesData = [
     {
         "library_id": "18",
         "library_name": "Biblioteca Nou Barris - Aurora Díaz Plaja",
-        "courses_found": 12,
+        "courses_found": 11,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell mitjà)",
@@ -616,10 +612,6 @@ const coursesData = [
             {
                 "title": "Lletra Petita  Tallers de Descoberta - Fem un guarniment nadalenc (4 a 9 anys)",
                 "date": "Divendres 18 de desembre (17:30-19:00 h)"
-            },
-            {
-                "title": "Lletra petita  Sac de Rondalles - La Filomena busca el Tió (6 mesos a 3 anys)",
-                "date": "Dimecres 9 de desembre (17:30-18:30 h)"
             },
             {
                 "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
@@ -800,7 +792,7 @@ const coursesData = [
     {
         "library_id": "3",
         "library_name": "Biblioteca Sant Pau-Santa Creu",
-        "courses_found": 2,
+        "courses_found": 3,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -809,6 +801,10 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Els Anys de plom: literatura i presó al Marroc de Hassan II",
                 "date": "Dimecres 7 d'abril (18:30-20:00 h) | Dimecres 5 de maig (18:30-20:00 h) | Dimecres 2 de juny (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Lera atòmica: els límits del possible",
+                "date": "Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 17 de març (18:30-20:00 h) | Dijous 15 d'abril (18:00-20:00 h)"
             }
         ]
     },
@@ -960,7 +956,7 @@ const coursesData = [
     {
         "library_id": "23",
         "library_name": "Biblioteca Xavier Benguerel",
-        "courses_found": 7,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -973,14 +969,6 @@ const coursesData = [
             {
                 "title": "Atrapallibres. Club de lectura infantil",
                 "date": "Dimecres 7 d'octubre (17:30-18:30 h) | Dimarts 3 de novembre (17:30-18:30 h) | Dimecres 13 de gener (17:30-18:30 h) | Dimecres 3 de febrer (17:30-18:30 h) | Dimecres 3 de març (17:30-18:30 h) | Dimecres 7 d'abril (17:30-18:30 h)"
-            },
-            {
-                "title": "Taller Catalunya Abstracta: Cinema viu (+7 anys).",
-                "date": "Dimecres 9 de desembre (17:30-19:00 h)"
-            },
-            {
-                "title": "Taller Catalunya Abstracta: Cinema viu (+7 anys).",
-                "date": "Dijous 10 de desembre (17:30-20:00 h)"
             },
             {
                 "title": "Club de lectura Teatre Lliure. Rocco i els seus germans",
@@ -1010,8 +998,8 @@ const coursesData = [
                 "date": "Dijous 17 de desembre (17:30-19:30 h)"
             },
             {
-                "title": "Club de lectura puntual: Negra i criminal.",
-                "date": "Divendres 23 d'octubre (18:30-20:00 h) | Divendres 13 de novembre (18:30-20:00 h) | Divendres 11 de desembre (18:30-20:00 h)"
+                "title": "Club de lectura puntual. Negra i criminal (edició febrer - abril)",
+                "date": "Dijous 11 de febrer (18:30-20:00 h) | Dijous 11 de març (18:30-20:00 h) | Dijous 8 d'abril (18:30-20:00 h) | Dijous 13 de maig (18:30-20:00 h)"
             }
         ]
     },
