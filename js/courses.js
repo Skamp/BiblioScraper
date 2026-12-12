@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-12T01:01:16.919141';
+const scrapeTimestamp = '2026-12-12T23:33:59.098729';
 const coursesData = [
     {
         "library_id": "1",
@@ -41,7 +41,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca Camp de l'Arpa - Caterina Albert",
-        "courses_found": 11,
+        "courses_found": 9,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -64,20 +64,12 @@ const coursesData = [
                 "date": "Dilluns 19 d'octubre (17:30-18:30 h) | Dilluns 16 de novembre (17:30-18:30 h) | Dilluns 18 de gener (17:30-18:30 h) | Dilluns 15 de febrer (17:30-18:30 h) | Dilluns 15 de març (17:30-18:30 h) | Dilluns 19 d'abril (17:30-18:30 h) | Dilluns 17 de maig (17:30-18:30 h)"
             },
             {
-                "title": "EstàsOn - Les científiques canvien el món! (9 a 12 anys)",
-                "date": "Dissabte 12 de desembre (11:00-13:00 h)"
-            },
-            {
                 "title": "EstàsOn - Desafiant la física (6 a 8 anys)",
                 "date": "Dissabte 19 de desembre (11:00-13:00 h)"
             },
             {
                 "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
                 "date": "Dimarts 22 de desembre (17:00-19:00 h)"
-            },
-            {
-                "title": "FM Taller de reparació de roba",
-                "date": "Dissabte 12 de desembre (10:30-12:00 h)"
             },
             {
                 "title": "FM Taller de collage de postals nadalenques amb collage",
@@ -493,7 +485,7 @@ const coursesData = [
     {
         "library_id": "37",
         "library_name": "Biblioteca Montbau-Albert Pérez Baró",
-        "courses_found": 7,
+        "courses_found": 6,
         "courses": [
             {
                 "title": "Club de lectura puntual. 25 anys de Booket",
@@ -506,10 +498,6 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dimecres 14 d'octubre (18:30-20:00 h) | Dimecres 11 de novembre (18:30-20:00 h) | Dimecres 13 de gener (18:30-20:00 h) | Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h) | Dimecres 14 d'abril (18:30-20:00 h) | Dimecres 12 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Literatura en Trànsit. Itineraris literaris als parcs.  Passeig per la Vall dHebron / la Clota",
-                "date": "Dissabte 12 de desembre (11:00-12:30 h)"
             },
             {
                 "title": "BCN NEGRA 2027. Taller de descoberta: converteix-te en detectiu amb Corbin Crow (De 9 a 12 anys).",
