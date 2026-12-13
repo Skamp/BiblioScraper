@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-12T23:33:59.098729';
+const scrapeTimestamp = '2026-12-13T23:22:30.793227';
 const coursesData = [
     {
         "library_id": "1",
@@ -129,7 +129,7 @@ const coursesData = [
     {
         "library_id": "13",
         "library_name": "Biblioteca El Carmel-Juan Marsé",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura de novel·la barcelonina",
@@ -150,10 +150,6 @@ const coursesData = [
             {
                 "title": "EstàsOn - La música: de lona a loïda (6 a 8 anys)",
                 "date": "Dimarts 15 de desembre (17:30-19:30 h)"
-            },
-            {
-                "title": "Literatura en Trànsit. Itineraris literaris als parcs.  Passeig pel Turó del Carmel",
-                "date": "Diumenge 13 de desembre (11:00-12:30 h)"
             }
         ]
     },
