@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-13T23:22:30.793227';
+const scrapeTimestamp = '2026-12-15T04:17:55.440645';
 const coursesData = [
     {
         "library_id": "1",
@@ -243,12 +243,12 @@ const coursesData = [
         "courses_found": 2,
         "courses": [
             {
-                "title": "Taller de dibuix (Hormigas S.A.)",
-                "date": "Dilluns 14 de desembre (17:30-18:30 h)"
+                "title": "Club de lectura puntual. \"Aurèlia Muñoz. Ens\"  \"La puntada subversiva\"",
+                "date": "Dijous 11 de març (18:30-20:00 h) | Dijous 8 d'abril (18:00-20:00 h)"
             },
             {
-                "title": "Club de lectura puntual. Aurèlia Muñoz. Ens  La puntada subversiva",
-                "date": "Dijous 11 de març (18:30-20:00 h) | Dijous 8 d'abril (18:00-20:00 h)"
+                "title": "Llegim-les \"Entre jardins\"",
+                "date": "Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
             }
         ]
     },
