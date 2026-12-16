@@ -1,86 +1,5 @@
-const scrapeTimestamp = '2026-12-16T03:22:03.856962';
+const scrapeTimestamp = '2026-12-16T18:34:09.896744';
 const coursesData = [
-    {
-        "library_id": "1",
-        "library_name": "Biblioteca Barceloneta-La Fraternitat",
-        "courses_found": 3,
-        "courses": [
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Dimarts 13 d'octubre (17:00-18:00 h) | Dimarts 10 de novembre (17:00-18:00 h) | Dimarts 15 de desembre (17:00-18:00 h) | Dimarts 12 de gener (17:00-18:00 h) | Dimarts 9 de febrer (17:00-18:00 h) | Dimarts 9 de març (17:00-18:00 h) | Dimarts 13 d'abril (17:00-18:00 h) | Dimarts 11 de maig (17:00-18:00 h) | Dimarts 8 de juny (17:00-18:00 h)"
-            },
-            {
-                "title": "Club de lectura. Lletres de Mèxic",
-                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura Teatre Lliure. Relíquia",
-                "date": "Dissabte 27 de febrer (17:00-18:30 h) | Dimarts 9 de març (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "19",
-        "library_name": "Biblioteca Bon Pastor - Josefina Castellví",
-        "courses_found": 3,
-        "courses": [
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Primeres lectures",
-                "date": "Dimecres 30 de setembre (17:30-18:30 h) | Dimecres 28 d'octubre (17:30-18:30 h) | Dimecres 25 de novembre (17:30-18:30 h) | Dimecres 20 de gener (17:30-18:30 h) | Dimecres 17 de febrer (17:30-18:30 h) | Dimecres 17 de març (17:30-18:30 h) | Dimecres 21 d'abril (17:30-18:30 h) | Dimecres 19 de maig (17:30-18:30 h)"
-            },
-            {
-                "title": "Lectures compartides",
-                "date": "Dimarts 29 de setembre (17:30-18:30 h) | Dimarts 27 d'octubre (17:30-18:30 h) | Dimarts 17 de novembre (17:30-18:30 h) | Dimarts 24 de novembre (17:30-18:30 h) | Dimarts 19 de gener (17:30-18:30 h) | Dimarts 16 de febrer (17:30-18:30 h) | Dimarts 16 de març (17:30-18:30 h) | Dimarts 13 d'abril (17:30-18:30 h) | Dimarts 18 de maig (17:30-18:30 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "34",
-        "library_name": "Biblioteca Camp de l'Arpa - Caterina Albert",
-        "courses_found": 9,
-        "courses": [
-            {
-                "title": "Club de lectura de llengua anglesa",
-                "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 31 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Dijous 8 d'octubre (12:00-13:00 h) | Dijous 12 de novembre (12:00-13:00 h) | Dijous 10 de desembre (12:00-13:00 h) | Dijous 14 de gener (12:00-13:00 h) | Dijous 11 de febrer (12:00-13:00 h) | Dijous 11 de març (12:00-13:00 h) | Dijous 8 d'abril (12:00-13:00 h) | Dijous 13 de maig (12:00-13:00 h) | Dijous 10 de juny (12:00-13:00 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimecres 7 d'octubre (18:30-19:30 h) | Dimecres 4 de novembre (18:30-19:30 h) | Dimecres 2 de desembre (18:30-19:30 h) | Dimecres 3 de febrer (18:30-19:30 h) | Dimecres 3 de març (18:30-19:30 h) | Dimecres 7 d'abril (18:30-19:30 h) | Dimecres 5 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura de llengua francesa",
-                "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 16 de desembre (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura de Còmic infantil (9-12 anys)",
-                "date": "Dilluns 19 d'octubre (17:30-18:30 h) | Dilluns 16 de novembre (17:30-18:30 h) | Dilluns 18 de gener (17:30-18:30 h) | Dilluns 15 de febrer (17:30-18:30 h) | Dilluns 15 de març (17:30-18:30 h) | Dilluns 19 d'abril (17:30-18:30 h) | Dilluns 17 de maig (17:30-18:30 h)"
-            },
-            {
-                "title": "EstàsOn - Desafiant la física (6 a 8 anys)",
-                "date": "Dissabte 19 de desembre (11:00-13:00 h)"
-            },
-            {
-                "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
-                "date": "Dimarts 22 de desembre (17:00-19:00 h)"
-            },
-            {
-                "title": "FM Taller de collage de postals nadalenques amb collage",
-                "date": "Dijous 17 de desembre (17:30-19:00 h)"
-            },
-            {
-                "title": "Visions de la Ciència. Un cervell ple de prejudicis: com desmuntar les nostres trampes mentals",
-                "date": "Dimecres 24 de febrer (18:30-20:00 h)"
-            }
-        ]
-    },
     {
         "library_id": "16",
         "library_name": "Biblioteca Canyelles - M. Àngels Rivas",
@@ -123,6 +42,79 @@ const coursesData = [
             {
                 "title": "Club de lectura jove. Literatura contemporània per entendre una mica més el món (edició març - maig)",
                 "date": "Dissabte 6 de març (11:00-12:30 h) | Dissabte 24 d'abril (11:00-12:30 h) | Dissabte 22 de maig (11:00-12:30 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "21",
+        "library_name": "Biblioteca El Besòs i el Maresme-Ramon d'Alòs-Mon",
+        "courses_found": 1,
+        "courses": [
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimarts 20 d'octubre (18:30-19:30 h) | Dimarts 17 de novembre (18:30-19:30 h) | Dimarts 15 de desembre (18:30-19:30 h) | Dimarts 19 de gener (18:30-19:30 h) | Dimarts 16 de febrer (18:30-19:30 h) | Dimarts 16 de març (18:30-19:30 h) | Dimarts 20 d'abril (18:30-19:30 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "19",
+        "library_name": "Biblioteca El Bon Pastor - Josefina Castellví",
+        "courses_found": 3,
+        "courses": [
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Primeres lectures",
+                "date": "Dimecres 30 de setembre (17:30-18:30 h) | Dimecres 28 d'octubre (17:30-18:30 h) | Dimecres 25 de novembre (17:30-18:30 h) | Dimecres 20 de gener (17:30-18:30 h) | Dimecres 17 de febrer (17:30-18:30 h) | Dimecres 17 de març (17:30-18:30 h) | Dimecres 21 d'abril (17:30-18:30 h) | Dimecres 19 de maig (17:30-18:30 h)"
+            },
+            {
+                "title": "Lectures compartides",
+                "date": "Dimarts 29 de setembre (17:30-18:30 h) | Dimarts 27 d'octubre (17:30-18:30 h) | Dimarts 17 de novembre (17:30-18:30 h) | Dimarts 24 de novembre (17:30-18:30 h) | Dimarts 19 de gener (17:30-18:30 h) | Dimarts 16 de febrer (17:30-18:30 h) | Dimarts 16 de març (17:30-18:30 h) | Dimarts 13 d'abril (17:30-18:30 h) | Dimarts 18 de maig (17:30-18:30 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "34",
+        "library_name": "Biblioteca El Camp de l'Arpa - Caterina Albert",
+        "courses_found": 9,
+        "courses": [
+            {
+                "title": "Club de lectura de llengua anglesa",
+                "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 31 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Dijous 8 d'octubre (12:00-13:00 h) | Dijous 12 de novembre (12:00-13:00 h) | Dijous 10 de desembre (12:00-13:00 h) | Dijous 14 de gener (12:00-13:00 h) | Dijous 11 de febrer (12:00-13:00 h) | Dijous 11 de març (12:00-13:00 h) | Dijous 8 d'abril (12:00-13:00 h) | Dijous 13 de maig (12:00-13:00 h) | Dijous 10 de juny (12:00-13:00 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimecres 7 d'octubre (18:30-19:30 h) | Dimecres 4 de novembre (18:30-19:30 h) | Dimecres 2 de desembre (18:30-19:30 h) | Dimecres 3 de febrer (18:30-19:30 h) | Dimecres 3 de març (18:30-19:30 h) | Dimecres 7 d'abril (18:30-19:30 h) | Dimecres 5 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura de llengua francesa",
+                "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 16 de desembre (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura de Còmic infantil (9-12 anys)",
+                "date": "Dilluns 19 d'octubre (17:30-18:30 h) | Dilluns 16 de novembre (17:30-18:30 h) | Dilluns 18 de gener (17:30-18:30 h) | Dilluns 15 de febrer (17:30-18:30 h) | Dilluns 15 de març (17:30-18:30 h) | Dilluns 19 d'abril (17:30-18:30 h) | Dilluns 17 de maig (17:30-18:30 h)"
+            },
+            {
+                "title": "EstàsOn - Desafiant la física (6 a 8 anys)",
+                "date": "Dissabte 19 de desembre (11:00-13:00 h)"
+            },
+            {
+                "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
+                "date": "Dimarts 22 de desembre (17:00-19:00 h)"
+            },
+            {
+                "title": "FM Taller de collage de postals nadalenques amb collage",
+                "date": "Dijous 17 de desembre (17:30-19:00 h)"
+            },
+            {
+                "title": "Visions de la Ciència. Un cervell ple de prejudicis: com desmuntar les nostres trampes mentals",
+                "date": "Dimecres 24 de febrer (18:30-20:00 h)"
             }
         ]
     },
@@ -173,35 +165,8 @@ const coursesData = [
         ]
     },
     {
-        "library_id": "30",
-        "library_name": "Biblioteca Esquerra de l'Eixample-Agustí Centelles",
-        "courses_found": 5,
-        "courses": [
-            {
-                "title": "Club de lectura general.",
-                "date": "Dilluns 19 d'octubre (11:00-12:30 h) | Dilluns 9 de novembre (11:00-12:30 h) | Dilluns 14 de desembre (11:00-12:30 h) | Dilluns 8 de febrer (11:00-12:30 h) | Dilluns 8 de març (11:00-12:30 h) | Dilluns 12 d'abril (11:00-12:30 h) | Dilluns 10 de maig (11:00-12:30 h)"
-            },
-            {
-                "title": "Club de lectura de fotollibres",
-                "date": "Dimarts 13 d'octubre (18:30-20:00 h) | Dimarts 10 de novembre (18:30-20:00 h) | Dimarts 12 de gener (18:30-20:00 h) | Dimarts 9 de febrer (18:30-20:00 h) | Dimarts 9 de març (18:30-20:00 h) | Dimarts 13 d'abril (18:30-20:00 h) | Dimarts 11 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura Literatura i Salut Mental",
-                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 18 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura sobre literatura basca",
-                "date": "Dimarts 27 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 26 de gener (18:30-20:00 h) | Dimarts 23 de febrer (18:30-20:00 h) | Dimarts 30 de març (18:30-20:00 h) | Dimarts 27 d'abril (18:30-20:00 h) | Dimarts 25 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura sobre literatura basca (Euskal Etxea)",
-                "date": "Dimarts 20 d'octubre (18:00-19:30 h) | Dimarts 17 de novembre (18:00-19:30 h) | Dimarts 19 de gener (18:00-19:30 h) | Dimarts 16 de febrer (18:00-19:30 h) | Dimarts 16 de març (18:00-19:30 h) | Dimarts 20 d'abril (18:00-19:30 h) | Dimarts 18 de maig (18:00-19:30 h)"
-            }
-        ]
-    },
-    {
         "library_id": "4",
-        "library_name": "Biblioteca Fort Pienc  Ana María Moix",
+        "library_name": "Biblioteca El Fort Pienc  Ana María Moix",
         "courses_found": 4,
         "courses": [
             {
@@ -223,25 +188,71 @@ const coursesData = [
         ]
     },
     {
-        "library_id": "7",
-        "library_name": "Biblioteca Francesc Candel",
+        "library_id": "28",
+        "library_name": "Biblioteca El Gòtic - Andreu Nin",
         "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura general.",
-                "date": "Dilluns 19 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 14 de desembre (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 15 de març (18:30-20:00 h) | Dilluns 12 d'abril (18:30-20:00 h) | Dilluns 10 de maig (18:30-20:00 h)"
+                "date": "Dimarts 13 d'octubre (18:30-19:30 h) | Dimarts 3 de novembre (18:30-19:30 h) | Dimarts 1 de desembre (18:30-19:30 h) | Dimarts 9 de febrer (18:30-19:30 h) | Dimarts 2 de març (18:30-19:30 h) | Dimarts 6 d'abril (18:30-19:30 h) | Dimarts 4 de maig (18:30-19:30 h)"
             },
             {
-                "title": "Club de lectura jove",
-                "date": "Dimecres 7 d'octubre (18:00-19:30 h) | Dimecres 2 de desembre (18:00-19:30 h) | Dimecres 10 de febrer (18:00-19:30 h) | Dimecres 10 de març (18:00-19:30 h) | Dimecres 14 d'abril (18:00-19:30 h) | Dimecres 16 de juny (18:00-19:30 h)"
+                "title": "Club de lectura jove. Literatura contemporània per entendre una mica més el món.",
+                "date": "Dissabte 17 d'octubre (11:00-12:30 h) | Dissabte 14 de novembre (11:00-12:30 h) | Dissabte 16 de gener (11:00-12:30 h) | Dissabte 20 de febrer (11:00-12:30 h)"
             },
             {
-                "title": "Club de lectura jove",
-                "date": "Dijous 1 d'octubre (17:30-18:30 h) | Dijous 5 de novembre (17:30-18:30 h) | Dijous 3 de desembre (17:30-18:30 h) | Dijous 14 de gener (17:30-18:30 h) | Dijous 4 de febrer (17:30-18:30 h) | Dijous 4 de març (17:30-18:30 h) | Dijous 1 d'abril (17:30-18:30 h) | Dijous 6 de maig (17:30-18:30 h)"
+                "title": "Club de lectura d'òpera. LiceuBIB",
+                "date": "Dilluns 26 d'octubre (18:00-20:00 h) | Dilluns 16 de novembre (18:00-20:00 h) | Dilluns 21 de desembre (18:00-20:00 h) | Dilluns 25 de gener (18:00-20:00 h) | Dimecres 3 de febrer (18:00-20:00 h) | Dilluns 22 de febrer (18:00-20:00 h) | Dimecres 3 de març (18:00-20:00 h) | Dimecres 31 de març (18:00-20:00 h) | Dimecres 12 de maig (18:00-20:00 h) | Dimecres 16 de juny (18:00-20:00 h)"
             },
             {
-                "title": "Racó dels pares. Primeres Passes: La festa d'aniversari. 6 mesos a 3 anys.",
-                "date": "Dimecres 24 de febrer (17:30-18:30 h)"
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 16 de desembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h) | Dimecres 16 de juny (17:00-18:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "8",
+        "library_name": "Biblioteca El Poble-sec - Francesc Boix",
+        "courses_found": 3,
+        "courses": [
+            {
+                "title": "Club de lectura puntual. Veus del Mediterrani, de la costa catalana a Grècia",
+                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 25 de febrer (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dilluns 26 d'octubre (18:30-20:00 h) | Dilluns 23 de novembre (18:30-20:00 h) | Dilluns 25 de gener (18:30-20:00 h) | Dilluns 22 de febrer (18:30-20:00 h) | Dilluns 15 de març (18:30-20:00 h) | Dilluns 26 d'abril (18:30-20:00 h) | Dilluns 24 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura Teatre Lliure. Drama romàntic",
+                "date": "Dissabte 13 de febrer (17:00-19:00 h) | Dimarts 2 de març (18:30-20:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "24",
+        "library_name": "Biblioteca El Poblenou-Manuel Arranz",
+        "courses_found": 5,
+        "courses": [
+            {
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 16 de desembre (18:30-19:30 h) | Dimecres 20 de gener (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h) | Dimecres 16 de juny (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimecres 14 d'octubre (18:30-20:00 h) | Dimecres 11 de novembre (18:30-20:00 h) | Dimecres 13 de gener (18:30-20:00 h) | Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h) | Dimecres 14 d'abril (18:30-20:00 h) | Dimecres 12 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura de llengua anglesa",
+                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 11 de gener (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 8 de març (18:30-20:00 h) | Dilluns 12 d'abril (18:30-20:00 h) | Dilluns 10 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura jove.",
+                "date": "Divendres 16 d'octubre (18:00-19:30 h) | Divendres 13 de novembre (18:00-19:30 h) | Divendres 15 de gener (18:00-19:30 h) | Divendres 19 de febrer (18:00-19:30 h) | Divendres 19 de març (18:00-19:30 h) | Divendres 16 d'abril (18:00-19:30 h) | Divendres 14 de maig (18:00-19:30 h)"
+            },
+            {
+                "title": "Atreveix-te amb els llibres. Club de lectura infantil",
+                "date": "Divendres 2 d'octubre (17:30-18:30 h) | Divendres 6 de novembre (17:30-18:30 h) | Divendres 8 de gener (17:30-18:30 h) | Divendres 5 de febrer (17:30-18:30 h) | Divendres 5 de març (17:30-18:30 h) | Divendres 2 d'abril (17:30-18:30 h) | Divendres 7 de maig (17:30-18:30 h)"
             }
         ]
     },
@@ -280,56 +291,6 @@ const coursesData = [
             {
                 "title": "\"Las que no hicieron boom\"",
                 "date": "Dimecres 3 de febrer (18:30-20:00 h) | Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 24 de febrer (18:30-20:00 h) | Dimecres 3 de març (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "28",
-        "library_name": "Biblioteca Gòtic - Andreu Nin",
-        "courses_found": 4,
-        "courses": [
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimarts 13 d'octubre (18:30-19:30 h) | Dimarts 3 de novembre (18:30-19:30 h) | Dimarts 1 de desembre (18:30-19:30 h) | Dimarts 9 de febrer (18:30-19:30 h) | Dimarts 2 de març (18:30-19:30 h) | Dimarts 6 d'abril (18:30-19:30 h) | Dimarts 4 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura jove. Literatura contemporània per entendre una mica més el món.",
-                "date": "Dissabte 17 d'octubre (11:00-12:30 h) | Dissabte 14 de novembre (11:00-12:30 h) | Dissabte 16 de gener (11:00-12:30 h) | Dissabte 20 de febrer (11:00-12:30 h)"
-            },
-            {
-                "title": "Club de lectura d'òpera. LiceuBIB",
-                "date": "Dilluns 26 d'octubre (18:00-20:00 h) | Dilluns 16 de novembre (18:00-20:00 h) | Dilluns 21 de desembre (18:00-20:00 h) | Dilluns 25 de gener (18:00-20:00 h) | Dimecres 3 de febrer (18:00-20:00 h) | Dilluns 22 de febrer (18:00-20:00 h) | Dimecres 3 de març (18:00-20:00 h) | Dimecres 31 de març (18:00-20:00 h) | Dimecres 12 de maig (18:00-20:00 h) | Dimecres 16 de juny (18:00-20:00 h)"
-            },
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 16 de desembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h) | Dimecres 16 de juny (17:00-18:00 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "14",
-        "library_name": "Biblioteca Guinardó-Mercè Rodoreda",
-        "courses_found": 5,
-        "courses": [
-            {
-                "title": "Club de lectura de poesia",
-                "date": "Dimarts 13 d'octubre (18:30-20:00 h) | Dimarts 10 de novembre (18:30-20:00 h) | Dimarts 12 de gener (18:30-20:00 h) | Dimarts 9 de febrer (18:30-20:00 h) | Dimarts 9 de març (18:30-20:00 h) | Dimarts 13 d'abril (18:30-20:00 h) | Dimarts 11 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 18 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Divendres 16 d'octubre (10:00-11:00 h) | Divendres 13 de novembre (10:00-11:00 h) | Divendres 11 de desembre (10:00-11:00 h) | Divendres 8 de gener (10:00-11:00 h) | Divendres 12 de febrer (10:00-11:00 h) | Divendres 12 de març (10:00-11:00 h) | Divendres 9 d'abril (10:00-11:00 h) | Divendres 14 de maig (10:00-11:00 h) | Divendres 11 de juny (10:00-11:00 h)"
-            },
-            {
-                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
-                "date": "Dijous 7 de gener (17:30-19:30 h)"
-            },
-            {
-                "title": "EstàsOn. Crea la teva postal lluminosa! (9 a 12 anys)",
-                "date": "Divendres 8 de gener (17:30-19:30 h)"
             }
         ]
     },
@@ -415,6 +376,45 @@ const coursesData = [
         ]
     },
     {
+        "library_id": "36",
+        "library_name": "Biblioteca Joan Maragall",
+        "courses_found": 8,
+        "courses": [
+            {
+                "title": "Club de lectura de llengua alemanya",
+                "date": "Dilluns 19 d'octubre (18:30-19:30 h) | Dilluns 9 de novembre (18:30-19:30 h) | Dilluns 14 de desembre (18:30-19:30 h) | Dilluns 11 de gener (18:30-19:30 h) | Dilluns 8 de febrer (18:30-19:30 h) | Dilluns 12 d'abril (18:30-19:30 h) | Dilluns 10 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimecres 14 d'octubre (18:30-19:30 h) | Dimecres 11 de novembre (18:30-19:30 h) | Dimecres 13 de gener (18:30-19:30 h) | Dimecres 10 de febrer (18:30-19:30 h) | Dimecres 10 de març (18:30-19:30 h) | Dimecres 14 d'abril (18:30-19:30 h) | Dimecres 12 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura de llengua italiana",
+                "date": "Dimarts 3 de novembre (18:30-19:30 h) | Dimarts 1 de desembre (18:30-19:30 h) | Dimarts 12 de gener (18:30-19:30 h) | Dimarts 2 de febrer (18:30-19:30 h) | Dimarts 2 de març (18:30-19:30 h) | Dimarts 6 d'abril (18:30-19:30 h) | Dimarts 4 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Divendres 2 d'octubre (10:00-11:00 h) | Divendres 6 de novembre (10:00-11:00 h) | Divendres 4 de desembre (10:00-11:00 h) | Divendres 15 de gener (10:00-11:00 h) | Divendres 5 de febrer (10:00-11:00 h) | Divendres 5 de març (10:00-11:00 h) | Divendres 2 d'abril (10:00-11:00 h) | Divendres 7 de maig (10:00-11:00 h) | Divendres 4 de juny (10:00-11:00 h)"
+            },
+            {
+                "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
+                "date": "Dijous 7 de gener (17:30-19:30 h)"
+            },
+            {
+                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
+                "date": "Dimarts 5 de gener (11:00-13:00 h)"
+            },
+            {
+                "title": "EstàsOn. Petits cineastes dhivern. (6 a 8 anys)",
+                "date": "Dilluns 4 de gener (11:00-13:00 h)"
+            },
+            {
+                "title": "EstàsOn. Un nadal en Stop Motion! (9 a 12 anys)",
+                "date": "Divendres 8 de gener (17:30-19:30 h)"
+            }
+        ]
+    },
+    {
         "library_id": "42",
         "library_name": "Biblioteca Joan Miró",
         "courses_found": 3,
@@ -430,6 +430,129 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Tatreveixes amb Proust? (quarta part)",
                 "date": "Dijous 13 de maig (18:30-20:00 h) | Dijous 10 de juny (18:30-20:00 h) | Dijous 15 de juliol (18:30-20:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "30",
+        "library_name": "Biblioteca L'Esquerra de l'Eixample-Agustí Centell",
+        "courses_found": 5,
+        "courses": [
+            {
+                "title": "Club de lectura general.",
+                "date": "Dilluns 19 d'octubre (11:00-12:30 h) | Dilluns 9 de novembre (11:00-12:30 h) | Dilluns 14 de desembre (11:00-12:30 h) | Dilluns 8 de febrer (11:00-12:30 h) | Dilluns 8 de març (11:00-12:30 h) | Dilluns 12 d'abril (11:00-12:30 h) | Dilluns 10 de maig (11:00-12:30 h)"
+            },
+            {
+                "title": "Club de lectura de fotollibres",
+                "date": "Dimarts 13 d'octubre (18:30-20:00 h) | Dimarts 10 de novembre (18:30-20:00 h) | Dimarts 12 de gener (18:30-20:00 h) | Dimarts 9 de febrer (18:30-20:00 h) | Dimarts 9 de març (18:30-20:00 h) | Dimarts 13 d'abril (18:30-20:00 h) | Dimarts 11 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura Literatura i Salut Mental",
+                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 18 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura sobre literatura basca",
+                "date": "Dimarts 27 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 26 de gener (18:30-20:00 h) | Dimarts 23 de febrer (18:30-20:00 h) | Dimarts 30 de març (18:30-20:00 h) | Dimarts 27 d'abril (18:30-20:00 h) | Dimarts 25 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura sobre literatura basca (Euskal Etxea)",
+                "date": "Dimarts 20 d'octubre (18:00-19:30 h) | Dimarts 17 de novembre (18:00-19:30 h) | Dimarts 19 de gener (18:00-19:30 h) | Dimarts 16 de febrer (18:00-19:30 h) | Dimarts 16 de març (18:00-19:30 h) | Dimarts 20 d'abril (18:00-19:30 h) | Dimarts 18 de maig (18:00-19:30 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "1",
+        "library_name": "Biblioteca La Barceloneta-La Fraternitat",
+        "courses_found": 3,
+        "courses": [
+            {
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Dimarts 13 d'octubre (17:00-18:00 h) | Dimarts 10 de novembre (17:00-18:00 h) | Dimarts 15 de desembre (17:00-18:00 h) | Dimarts 12 de gener (17:00-18:00 h) | Dimarts 9 de febrer (17:00-18:00 h) | Dimarts 9 de març (17:00-18:00 h) | Dimarts 13 d'abril (17:00-18:00 h) | Dimarts 11 de maig (17:00-18:00 h) | Dimarts 8 de juny (17:00-18:00 h)"
+            },
+            {
+                "title": "Club de lectura. Lletres de Mèxic",
+                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura Teatre Lliure. Relíquia",
+                "date": "Dissabte 27 de febrer (17:00-18:30 h) | Dimarts 9 de març (18:30-20:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "7",
+        "library_name": "Biblioteca La Marina de Port - Francesc Candel",
+        "courses_found": 4,
+        "courses": [
+            {
+                "title": "Club de lectura general.",
+                "date": "Dilluns 19 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 14 de desembre (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 15 de març (18:30-20:00 h) | Dilluns 12 d'abril (18:30-20:00 h) | Dilluns 10 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura jove",
+                "date": "Dimecres 7 d'octubre (18:00-19:30 h) | Dimecres 2 de desembre (18:00-19:30 h) | Dimecres 10 de febrer (18:00-19:30 h) | Dimecres 10 de març (18:00-19:30 h) | Dimecres 14 d'abril (18:00-19:30 h) | Dimecres 16 de juny (18:00-19:30 h)"
+            },
+            {
+                "title": "Club de lectura jove",
+                "date": "Dijous 1 d'octubre (17:30-18:30 h) | Dijous 5 de novembre (17:30-18:30 h) | Dijous 3 de desembre (17:30-18:30 h) | Dijous 14 de gener (17:30-18:30 h) | Dijous 4 de febrer (17:30-18:30 h) | Dijous 4 de març (17:30-18:30 h) | Dijous 1 d'abril (17:30-18:30 h) | Dijous 6 de maig (17:30-18:30 h)"
+            },
+            {
+                "title": "Racó dels pares. Primeres Passes: La festa d'aniversari. 6 mesos a 3 anys.",
+                "date": "Dimecres 24 de febrer (17:30-18:30 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "10",
+        "library_name": "Biblioteca La Maternitat i Sant Ramon - Miquel Ll.",
+        "courses_found": 3,
+        "courses": [
+            {
+                "title": "Club de lectura general.",
+                "date": "Dilluns 5 d'octubre (18:30-20:00 h) | Dilluns 2 de novembre (18:30-20:00 h) | Dilluns 14 de desembre (18:30-20:00 h) | Dilluns 1 de febrer (18:30-20:00 h) | Dilluns 1 de març (18:30-20:00 h) | Dilluns 5 d'abril (18:30-20:00 h) | Dilluns 3 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura de literatura de viatges",
+                "date": "Dijous 19 de novembre (18:30-20:00 h) | Dijous 17 de desembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 18 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Literatura i esports (segona edició)",
+                "date": "Dijous 25 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 29 d'abril (18:30-20:00 h) | Dijous 27 de maig (18:30-20:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "5",
+        "library_name": "Biblioteca La Sagrada Família-Josep M. Ainaud de L",
+        "courses_found": 7,
+        "courses": [
+            {
+                "title": "Taller de descoberta \"Les invisibles\". Frances Gabe i la robot. (5 a 10 anys)",
+                "date": "Dijous 17 de desembre (17:30-19:00 h)"
+            },
+            {
+                "title": "Club de lectura de còmic",
+                "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 31 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura puntual. Veus de dones de l'Ebre.",
+                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 22 de desembre (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimecres 14 d'octubre (18:30-19:30 h) | Dimecres 11 de novembre (18:30-19:30 h) | Dimecres 13 de gener (18:30-19:30 h) | Dimecres 10 de febrer (18:30-19:30 h) | Dimecres 10 de març (18:30-19:30 h) | Dimecres 14 d'abril (18:30-19:30 h) | Dimecres 12 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura LGTBIAQ+",
+                "date": "Dimecres 7 d'octubre (18:30-19:30 h) | Dimecres 4 de novembre (18:30-19:30 h) | Dimecres 13 de gener (18:30-19:30 h) | Dimecres 3 de febrer (18:30-19:30 h) | Dimecres 3 de març (18:30-19:30 h) | Dimecres 7 d'abril (18:30-19:30 h) | Dimecres 5 de maig (18:30-19:30 h) | Dimecres 2 de juny (18:30-19:30 h)"
+            },
+            {
+                "title": "Club de lectura de ciència",
+                "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 20 de gener (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h)"
+            },
+            {
+                "title": "Visions de la Ciència. L'art d'avançar: plasticitat cerebral i feedback constructiu",
+                "date": "Dimarts 9 de març (18:30-20:00 h)"
             }
         ]
     },
@@ -453,21 +576,40 @@ const coursesData = [
         ]
     },
     {
-        "library_id": "10",
-        "library_name": "Biblioteca Les Corts-Miquel Llongueras",
-        "courses_found": 3,
+        "library_id": "33",
+        "library_name": "Biblioteca La Trinitat Vella - J. Barbero",
+        "courses_found": 1,
         "courses": [
             {
                 "title": "Club de lectura general.",
-                "date": "Dilluns 5 d'octubre (18:30-20:00 h) | Dilluns 2 de novembre (18:30-20:00 h) | Dilluns 14 de desembre (18:30-20:00 h) | Dilluns 1 de febrer (18:30-20:00 h) | Dilluns 1 de març (18:30-20:00 h) | Dilluns 5 d'abril (18:30-20:00 h) | Dilluns 3 de maig (18:30-20:00 h)"
+                "date": "Dimecres 7 d'octubre (18:30-20:00 h) | Dimecres 4 de novembre (18:30-20:00 h) | Dimecres 13 de gener (18:30-20:00 h) | Dimecres 3 de febrer (18:30-20:00 h) | Dimecres 3 de març (18:30-20:00 h) | Dimecres 7 d'abril (18:30-20:00 h) | Dimecres 5 de maig (18:30-20:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "12",
+        "library_name": "Biblioteca La Vila de Gràcia - Rosa M. Arquimbau",
+        "courses_found": 5,
+        "courses": [
+            {
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Divendres 16 d'octubre (12:00-13:00 h) | Divendres 13 de novembre (12:00-13:00 h) | Divendres 11 de desembre (12:00-13:00 h) | Divendres 8 de gener (12:00-13:00 h) | Divendres 5 de febrer (12:00-13:00 h) | Divendres 12 de febrer (12:00-13:00 h) | Divendres 12 de març (12:00-13:00 h) | Divendres 9 d'abril (12:00-13:00 h) | Divendres 14 de maig (12:00-13:00 h) | Divendres 11 de juny (12:00-13:00 h)"
             },
             {
-                "title": "Club de lectura de literatura de viatges",
-                "date": "Dijous 19 de novembre (18:30-20:00 h) | Dijous 17 de desembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 18 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
+                "title": "Club de lectura puntual. Literatura africana (segona edició)",
+                "date": "Dilluns 5 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 11 de gener (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h)"
             },
             {
-                "title": "Club de lectura puntual. Literatura i esports (segona edició)",
-                "date": "Dijous 25 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 29 d'abril (18:30-20:00 h) | Dijous 27 de maig (18:30-20:00 h)"
+                "title": "Club de lectura de llengua alemanya",
+                "date": "Dijous 15 d'octubre (18:00-20:00 h) | Dijous 19 de novembre (18:00-20:00 h) | Dijous 17 de desembre (18:00-20:00 h) | Dijous 21 de gener (18:00-20:00 h) | Dijous 18 de febrer (18:00-20:00 h) | Dijous 15 d'abril (18:00-20:00 h) | Dijous 20 de maig (18:00-20:00 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Visions de la Ciència. Cervell 2.0: realitat augmentada en un futur digital",
+                "date": "Dimarts 2 de març (18:30-20:00 h)"
             }
         ]
     },
@@ -479,6 +621,33 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dijous 1 d'octubre (18:30-20:00 h) | Dijous 5 de novembre (18:30-20:00 h) | Dijous 3 de desembre (18:30-20:00 h) | Dijous 4 de febrer (18:30-20:00 h) | Dijous 4 de març (18:30-20:00 h) | Dijous 1 d'abril (18:30-20:00 h) | Dijous 6 de maig (18:30-20:00 h)"
+            }
+        ]
+    },
+    {
+        "library_id": "14",
+        "library_name": "Biblioteca Mercè Rodoreda",
+        "courses_found": 5,
+        "courses": [
+            {
+                "title": "Club de lectura de poesia",
+                "date": "Dimarts 13 d'octubre (18:30-20:00 h) | Dimarts 10 de novembre (18:30-20:00 h) | Dimarts 12 de gener (18:30-20:00 h) | Dimarts 9 de febrer (18:30-20:00 h) | Dimarts 9 de març (18:30-20:00 h) | Dimarts 13 d'abril (18:30-20:00 h) | Dimarts 11 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura general.",
+                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 18 de febrer (18:30-20:00 h) | Dijous 18 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 20 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura de llengua catalana (nivell bàsic)",
+                "date": "Divendres 16 d'octubre (10:00-11:00 h) | Divendres 13 de novembre (10:00-11:00 h) | Divendres 11 de desembre (10:00-11:00 h) | Divendres 8 de gener (10:00-11:00 h) | Divendres 12 de febrer (10:00-11:00 h) | Divendres 12 de març (10:00-11:00 h) | Divendres 9 d'abril (10:00-11:00 h) | Divendres 14 de maig (10:00-11:00 h) | Divendres 11 de juny (10:00-11:00 h)"
+            },
+            {
+                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
+                "date": "Dijous 7 de gener (17:30-19:30 h)"
+            },
+            {
+                "title": "EstàsOn. Crea la teva postal lluminosa! (9 a 12 anys)",
+                "date": "Divendres 8 de gener (17:30-19:30 h)"
             }
         ]
     },
@@ -604,98 +773,6 @@ const coursesData = [
         ]
     },
     {
-        "library_id": "8",
-        "library_name": "Biblioteca Poble-sec Francesc Boix",
-        "courses_found": 3,
-        "courses": [
-            {
-                "title": "Club de lectura puntual. Veus del Mediterrani, de la costa catalana a Grècia",
-                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 21 de gener (18:30-20:00 h) | Dijous 25 de febrer (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dilluns 26 d'octubre (18:30-20:00 h) | Dilluns 23 de novembre (18:30-20:00 h) | Dilluns 25 de gener (18:30-20:00 h) | Dilluns 22 de febrer (18:30-20:00 h) | Dilluns 15 de març (18:30-20:00 h) | Dilluns 26 d'abril (18:30-20:00 h) | Dilluns 24 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura Teatre Lliure. Drama romàntic",
-                "date": "Dissabte 13 de febrer (17:00-19:00 h) | Dimarts 2 de març (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "24",
-        "library_name": "Biblioteca Poblenou-Manuel Arranz",
-        "courses_found": 5,
-        "courses": [
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 16 de desembre (18:30-19:30 h) | Dimecres 20 de gener (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h) | Dimecres 16 de juny (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimecres 14 d'octubre (18:30-20:00 h) | Dimecres 11 de novembre (18:30-20:00 h) | Dimecres 13 de gener (18:30-20:00 h) | Dimecres 10 de febrer (18:30-20:00 h) | Dimecres 10 de març (18:30-20:00 h) | Dimecres 14 d'abril (18:30-20:00 h) | Dimecres 12 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura de llengua anglesa",
-                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 11 de gener (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 8 de març (18:30-20:00 h) | Dilluns 12 d'abril (18:30-20:00 h) | Dilluns 10 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura jove.",
-                "date": "Divendres 16 d'octubre (18:00-19:30 h) | Divendres 13 de novembre (18:00-19:30 h) | Divendres 15 de gener (18:00-19:30 h) | Divendres 19 de febrer (18:00-19:30 h) | Divendres 19 de març (18:00-19:30 h) | Divendres 16 d'abril (18:00-19:30 h) | Divendres 14 de maig (18:00-19:30 h)"
-            },
-            {
-                "title": "Atreveix-te amb els llibres. Club de lectura infantil",
-                "date": "Divendres 2 d'octubre (17:30-18:30 h) | Divendres 6 de novembre (17:30-18:30 h) | Divendres 8 de gener (17:30-18:30 h) | Divendres 5 de febrer (17:30-18:30 h) | Divendres 5 de març (17:30-18:30 h) | Divendres 2 d'abril (17:30-18:30 h) | Divendres 7 de maig (17:30-18:30 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "21",
-        "library_name": "Biblioteca Ramon d'Alòs-Moner",
-        "courses_found": 1,
-        "courses": [
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimarts 20 d'octubre (18:30-19:30 h) | Dimarts 17 de novembre (18:30-19:30 h) | Dimarts 15 de desembre (18:30-19:30 h) | Dimarts 19 de gener (18:30-19:30 h) | Dimarts 16 de febrer (18:30-19:30 h) | Dimarts 16 de març (18:30-19:30 h) | Dimarts 20 d'abril (18:30-19:30 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "5",
-        "library_name": "Biblioteca Sagrada Família-Josep M. Ainaud de Lasa",
-        "courses_found": 7,
-        "courses": [
-            {
-                "title": "Taller de descoberta \"Les invisibles\". Frances Gabe i la robot. (5 a 10 anys)",
-                "date": "Dijous 17 de desembre (17:30-19:00 h)"
-            },
-            {
-                "title": "Club de lectura de còmic",
-                "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 31 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura puntual. Veus de dones de l'Ebre.",
-                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 22 de desembre (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimecres 14 d'octubre (18:30-19:30 h) | Dimecres 11 de novembre (18:30-19:30 h) | Dimecres 13 de gener (18:30-19:30 h) | Dimecres 10 de febrer (18:30-19:30 h) | Dimecres 10 de març (18:30-19:30 h) | Dimecres 14 d'abril (18:30-19:30 h) | Dimecres 12 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura LGTBIAQ+",
-                "date": "Dimecres 7 d'octubre (18:30-19:30 h) | Dimecres 4 de novembre (18:30-19:30 h) | Dimecres 13 de gener (18:30-19:30 h) | Dimecres 3 de febrer (18:30-19:30 h) | Dimecres 3 de març (18:30-19:30 h) | Dimecres 7 d'abril (18:30-19:30 h) | Dimecres 5 de maig (18:30-19:30 h) | Dimecres 2 de juny (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura de ciència",
-                "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 20 de gener (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Visions de la Ciència. L'art d'avançar: plasticitat cerebral i feedback constructiu",
-                "date": "Dimarts 9 de març (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
         "library_id": "6",
         "library_name": "Biblioteca Sant Antoni-Joan Oliver",
         "courses_found": 3,
@@ -711,45 +788,6 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual: Especial BCNegra 27. Llegim \"Emma i Lola\", amb Quico Vilaró.",
                 "date": "Dimarts 9 de febrer (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "36",
-        "library_name": "Biblioteca Sant Gervasi - Joan Maragall",
-        "courses_found": 8,
-        "courses": [
-            {
-                "title": "Club de lectura de llengua alemanya",
-                "date": "Dilluns 19 d'octubre (18:30-19:30 h) | Dilluns 9 de novembre (18:30-19:30 h) | Dilluns 14 de desembre (18:30-19:30 h) | Dilluns 11 de gener (18:30-19:30 h) | Dilluns 8 de febrer (18:30-19:30 h) | Dilluns 12 d'abril (18:30-19:30 h) | Dilluns 10 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimecres 14 d'octubre (18:30-19:30 h) | Dimecres 11 de novembre (18:30-19:30 h) | Dimecres 13 de gener (18:30-19:30 h) | Dimecres 10 de febrer (18:30-19:30 h) | Dimecres 10 de març (18:30-19:30 h) | Dimecres 14 d'abril (18:30-19:30 h) | Dimecres 12 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura de llengua italiana",
-                "date": "Dimarts 3 de novembre (18:30-19:30 h) | Dimarts 1 de desembre (18:30-19:30 h) | Dimarts 12 de gener (18:30-19:30 h) | Dimarts 2 de febrer (18:30-19:30 h) | Dimarts 2 de març (18:30-19:30 h) | Dimarts 6 d'abril (18:30-19:30 h) | Dimarts 4 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Divendres 2 d'octubre (10:00-11:00 h) | Divendres 6 de novembre (10:00-11:00 h) | Divendres 4 de desembre (10:00-11:00 h) | Divendres 15 de gener (10:00-11:00 h) | Divendres 5 de febrer (10:00-11:00 h) | Divendres 5 de març (10:00-11:00 h) | Divendres 2 d'abril (10:00-11:00 h) | Divendres 7 de maig (10:00-11:00 h) | Divendres 4 de juny (10:00-11:00 h)"
-            },
-            {
-                "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
-                "date": "Dijous 7 de gener (17:30-19:30 h)"
-            },
-            {
-                "title": "EstàsOn. Construïm una estrella en 3D! (9 a 12 anys)",
-                "date": "Dimarts 5 de gener (11:00-13:00 h)"
-            },
-            {
-                "title": "EstàsOn. Petits cineastes dhivern. (6 a 8 anys)",
-                "date": "Dilluns 4 de gener (11:00-13:00 h)"
-            },
-            {
-                "title": "EstàsOn. Un nadal en Stop Motion! (9 a 12 anys)",
-                "date": "Divendres 8 de gener (17:30-19:30 h)"
             }
         ]
     },
@@ -819,19 +857,8 @@ const coursesData = [
         ]
     },
     {
-        "library_id": "33",
-        "library_name": "Biblioteca Trinitat Vella - J. Barbero",
-        "courses_found": 1,
-        "courses": [
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimecres 7 d'octubre (18:30-20:00 h) | Dimecres 4 de novembre (18:30-20:00 h) | Dimecres 13 de gener (18:30-20:00 h) | Dimecres 3 de febrer (18:30-20:00 h) | Dimecres 3 de març (18:30-20:00 h) | Dimecres 7 d'abril (18:30-20:00 h) | Dimecres 5 de maig (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
         "library_id": "31",
-        "library_name": "Biblioteca Vallcarca i els Penitents",
+        "library_name": "Biblioteca Vallcarca i els Penitents-M. Antonieta",
         "courses_found": 2,
         "courses": [
             {
@@ -864,33 +891,6 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. De Detroit a Berlín: Literatura, techno i cultura (segona edició)",
                 "date": "Dimarts 2 de febrer (18:30-20:00 h) | Dimarts 2 de març (18:30-20:00 h) | Dimarts 6 d'abril (18:30-20:00 h) | Dimarts 4 de maig (18:30-20:00 h)"
-            }
-        ]
-    },
-    {
-        "library_id": "12",
-        "library_name": "Biblioteca Vila de Gràcia - Rosa M. Arquimbau",
-        "courses_found": 5,
-        "courses": [
-            {
-                "title": "Club de lectura de llengua catalana (nivell bàsic)",
-                "date": "Divendres 16 d'octubre (12:00-13:00 h) | Divendres 13 de novembre (12:00-13:00 h) | Divendres 11 de desembre (12:00-13:00 h) | Divendres 8 de gener (12:00-13:00 h) | Divendres 5 de febrer (12:00-13:00 h) | Divendres 12 de febrer (12:00-13:00 h) | Divendres 12 de març (12:00-13:00 h) | Divendres 9 d'abril (12:00-13:00 h) | Divendres 14 de maig (12:00-13:00 h) | Divendres 11 de juny (12:00-13:00 h)"
-            },
-            {
-                "title": "Club de lectura puntual. Literatura africana (segona edició)",
-                "date": "Dilluns 5 d'octubre (18:30-20:00 h) | Dilluns 9 de novembre (18:30-20:00 h) | Dilluns 11 de gener (18:30-20:00 h) | Dilluns 8 de febrer (18:30-20:00 h)"
-            },
-            {
-                "title": "Club de lectura de llengua alemanya",
-                "date": "Dijous 15 d'octubre (18:00-20:00 h) | Dijous 19 de novembre (18:00-20:00 h) | Dijous 17 de desembre (18:00-20:00 h) | Dijous 21 de gener (18:00-20:00 h) | Dijous 18 de febrer (18:00-20:00 h) | Dijous 15 d'abril (18:00-20:00 h) | Dijous 20 de maig (18:00-20:00 h)"
-            },
-            {
-                "title": "Club de lectura general.",
-                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 20 d'abril (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "Visions de la Ciència. Cervell 2.0: realitat augmentada en un futur digital",
-                "date": "Dimarts 2 de març (18:30-20:00 h)"
             }
         ]
     },
@@ -943,7 +943,7 @@ const coursesData = [
     {
         "library_id": "26",
         "library_name": "Biblioteca Zona Nord - Mària Sánchez",
-        "courses_found": 6,
+        "courses_found": 8,
         "courses": [
             {
                 "title": "Atreveix-te amb els llibres. Club de lectura infantil",
@@ -966,8 +966,16 @@ const coursesData = [
                 "date": "Dijous 17 de desembre (17:30-19:30 h)"
             },
             {
-                "title": "Club de lectura puntual. Negra i criminal (edició febrer - abril)",
+                "title": "Club de lectura puntual. Negra i criminal (edició febrer - maig)",
                 "date": "Dijous 11 de febrer (18:30-20:00 h) | Dijous 11 de març (18:30-20:00 h) | Dijous 8 d'abril (18:30-20:00 h) | Dijous 13 de maig (18:30-20:00 h)"
+            },
+            {
+                "title": "Gaming Club infantil (6 a 12 anys)",
+                "date": "Dimecres 27 de gener (17:30-18:30 h) | Dimecres 24 de febrer (17:30-18:30 h) | Dimecres 31 de març (17:30-18:30 h) | Dimecres 28 d'abril (17:30-18:30 h) | Dimecres 26 de maig (17:30-18:30 h)"
+            },
+            {
+                "title": "Relats Brodats. Missió Sinsombrero",
+                "date": "Dilluns 15 de febrer (16:00-17:30 h) | Dilluns 15 de març (16:00-17:30 h) | Dilluns 12 d'abril (16:00-17:30 h) | Dilluns 10 de maig (16:00-17:30 h) | Dilluns 14 de juny (16:00-17:30 h) | Dilluns 18 d'octubre (16:00-17:30 h) | Dilluns 15 de novembre (16:00-17:30 h) | Dilluns 13 de desembre (16:00-17:30 h)"
             }
         ]
     },
