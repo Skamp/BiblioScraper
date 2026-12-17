@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-16T18:34:09.896744';
+const scrapeTimestamp = '2026-12-17T14:47:03.750355';
 const coursesData = [
     {
         "library_id": "16",
@@ -78,7 +78,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca El Camp de l'Arpa - Caterina Albert",
-        "courses_found": 9,
+        "courses_found": 10,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -115,6 +115,10 @@ const coursesData = [
             {
                 "title": "Visions de la Ciència. Un cervell ple de prejudicis: com desmuntar les nostres trampes mentals",
                 "date": "Dimecres 24 de febrer (18:30-20:00 h)"
+            },
+            {
+                "title": "FM Taller de reparació de roba",
+                "date": "Dissabte 9 de gener (10:30-12:00 h)"
             }
         ]
     },
@@ -378,7 +382,7 @@ const coursesData = [
     {
         "library_id": "36",
         "library_name": "Biblioteca Joan Maragall",
-        "courses_found": 8,
+        "courses_found": 9,
         "courses": [
             {
                 "title": "Club de lectura de llengua alemanya",
@@ -411,6 +415,10 @@ const coursesData = [
             {
                 "title": "EstàsOn. Un nadal en Stop Motion! (9 a 12 anys)",
                 "date": "Divendres 8 de gener (17:30-19:30 h)"
+            },
+            {
+                "title": "Atreveix-te amb els llibres (8 a 10 anys)",
+                "date": "Dissabte 13 de febrer (11:30-12:30 h) | Dissabte 13 de març (11:30-12:30 h) | Dissabte 17 d'abril (11:30-12:30 h)"
             }
         ]
     },
@@ -654,12 +662,8 @@ const coursesData = [
     {
         "library_id": "37",
         "library_name": "Biblioteca Montbau-Albert Pérez Baró",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
-            {
-                "title": "Club de lectura puntual. 25 anys de Booket",
-                "date": "Dijous 15 d'octubre (18:30-20:00 h) | Dijous 19 de novembre (18:30-20:00 h) | Dijous 17 de desembre (18:30-20:00 h)"
-            },
             {
                 "title": "Club de lectura de novel·la negra",
                 "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 17 de novembre (18:30-20:00 h) | Dimarts 15 de desembre (18:30-20:00 h) | Dimarts 19 de gener (18:30-20:00 h) | Dimarts 16 de febrer (18:30-20:00 h) | Dimarts 16 de març (18:30-20:00 h) | Dimarts 18 de maig (18:30-20:00 h)"
@@ -813,7 +817,7 @@ const coursesData = [
     {
         "library_id": "47",
         "library_name": "Biblioteca Sarrià  J. V. Foix",
-        "courses_found": 3,
+        "courses_found": 2,
         "courses": [
             {
                 "title": "Atreveix-te amb els llibres (6 a 8 anys)",
@@ -822,10 +826,6 @@ const coursesData = [
             {
                 "title": "Club de lectura general.",
                 "date": "Dijous 8 d'octubre (18:30-20:00 h) | Dijous 12 de novembre (18:30-20:00 h) | Dijous 10 de desembre (18:30-20:00 h) | Dijous 11 de febrer (18:30-20:00 h) | Dijous 4 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h) | Dijous 13 de maig (18:30-20:00 h)"
-            },
-            {
-                "title": "EstàsOn - Desafiant la física (6 a 8 anys)",
-                "date": "Dimecres 16 de desembre (17:30-19:30 h)"
             }
         ]
     },
