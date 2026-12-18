@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-17T14:47:03.750355';
+const scrapeTimestamp = '2026-12-18T14:33:34.872326';
 const coursesData = [
     {
         "library_id": "16",
@@ -78,7 +78,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca El Camp de l'Arpa - Caterina Albert",
-        "courses_found": 10,
+        "courses_found": 9,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -107,10 +107,6 @@ const coursesData = [
             {
                 "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
                 "date": "Dimarts 22 de desembre (17:00-19:00 h)"
-            },
-            {
-                "title": "FM Taller de collage de postals nadalenques amb collage",
-                "date": "Dijous 17 de desembre (17:30-19:00 h)"
             },
             {
                 "title": "Visions de la Ciència. Un cervell ple de prejudicis: com desmuntar les nostres trampes mentals",
@@ -217,7 +213,7 @@ const coursesData = [
     {
         "library_id": "8",
         "library_name": "Biblioteca El Poble-sec - Francesc Boix",
-        "courses_found": 3,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura puntual. Veus del Mediterrani, de la costa catalana a Grècia",
@@ -230,6 +226,10 @@ const coursesData = [
             {
                 "title": "Club de lectura Teatre Lliure. Drama romàntic",
                 "date": "Dissabte 13 de febrer (17:00-19:00 h) | Dimarts 2 de març (18:30-20:00 h)"
+            },
+            {
+                "title": "Club de lectura a mida. Casa de la Premsa",
+                "date": "Dimecres 17 de març (18:30-20:00 h) | Dimarts 13 d'abril (18:30-20:00 h)"
             }
         ]
     },
@@ -532,12 +532,8 @@ const coursesData = [
     {
         "library_id": "5",
         "library_name": "Biblioteca La Sagrada Família-Josep M. Ainaud de L",
-        "courses_found": 7,
+        "courses_found": 6,
         "courses": [
-            {
-                "title": "Taller de descoberta \"Les invisibles\". Frances Gabe i la robot. (5 a 10 anys)",
-                "date": "Dijous 17 de desembre (17:30-19:00 h)"
-            },
             {
                 "title": "Club de lectura de còmic",
                 "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 31 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h)"
@@ -832,7 +828,7 @@ const coursesData = [
     {
         "library_id": "41",
         "library_name": "Biblioteca Sofia Barat",
-        "courses_found": 5,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura de novel·la històrica",
@@ -845,10 +841,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de llengua catalana (nivell bàsic)",
                 "date": "Divendres 9 d'octubre (11:00-12:00 h) | Divendres 13 de novembre (11:00-12:00 h) | Divendres 11 de desembre (11:00-12:00 h) | Divendres 8 de gener (11:00-12:00 h) | Divendres 12 de febrer (11:00-12:00 h) | Divendres 12 de març (11:00-12:00 h) | Divendres 9 d'abril (11:00-12:00 h) | Divendres 14 de maig (11:00-12:00 h) | Divendres 11 de juny (11:00-12:00 h)"
-            },
-            {
-                "title": "Lletra petita. Llibres a escena. El cargol i lherba de poniol",
-                "date": "Dijous 17 de desembre (17:30-18:30 h)"
             },
             {
                 "title": "Vine i llegeix amb mi, a la biblioteca em trobaràs! (de 6 a 12 anys)",
@@ -943,7 +935,7 @@ const coursesData = [
     {
         "library_id": "26",
         "library_name": "Biblioteca Zona Nord - Mària Sánchez",
-        "courses_found": 8,
+        "courses_found": 7,
         "courses": [
             {
                 "title": "Atreveix-te amb els llibres. Club de lectura infantil",
@@ -960,10 +952,6 @@ const coursesData = [
             {
                 "title": "Espai Gent gran",
                 "date": "Dilluns 7 de setembre (18:00-19:00 h) | Dilluns 14 de setembre (18:00-19:00 h) | Dilluns 21 de setembre (18:00-19:00 h) | Dilluns 28 de setembre (18:00-19:00 h) | Dilluns 5 d'octubre (18:00-19:00 h) | Dilluns 19 d'octubre (18:00-19:00 h) | Dilluns 26 d'octubre (18:00-19:00 h) | Dilluns 2 de novembre (18:00-19:00 h) | Dilluns 9 de novembre (18:00-19:00 h) | Dilluns 16 de novembre (18:00-19:00 h) | Dilluns 23 de novembre (18:00-19:00 h) | Dilluns 30 de novembre (18:00-19:00 h) | Dilluns 14 de desembre (18:00-19:00 h) | Dilluns 11 de gener (18:00-19:00 h) | Dilluns 18 de gener (18:00-19:00 h) | Dilluns 25 de gener (18:00-19:00 h) | Dilluns 1 de febrer (18:00-19:00 h) | Dilluns 8 de febrer (18:00-19:00 h) | Dilluns 15 de febrer (18:00-19:00 h) | Dilluns 22 de febrer (18:00-19:00 h) | Dilluns 1 de març (18:00-19:00 h) | Dilluns 8 de març (18:00-19:00 h) | Dilluns 15 de març (18:00-19:00 h) | Dilluns 5 d'abril (18:00-19:00 h) | Dilluns 12 d'abril (18:00-19:00 h) | Dilluns 19 d'abril (18:00-19:00 h) | Dilluns 26 d'abril (18:00-19:00 h) | Dilluns 3 de maig (18:00-19:00 h) | Dilluns 10 de maig (18:00-19:00 h) | Dilluns 17 de maig (18:00-19:00 h) | Dilluns 24 de maig (18:00-19:00 h) | Dilluns 31 de maig (18:00-19:00 h) | Dilluns 7 de juny (18:00-19:00 h) | Dilluns 14 de juny (18:00-19:00 h) | Dilluns 28 de juny (18:00-19:00 h)"
-            },
-            {
-                "title": "EstàsOn - Investigadores del mar! (6 a 8 anys)",
-                "date": "Dijous 17 de desembre (17:30-19:30 h)"
             },
             {
                 "title": "Club de lectura puntual. Negra i criminal (edició febrer - maig)",
