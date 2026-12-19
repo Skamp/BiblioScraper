@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-18T14:33:34.872326';
+const scrapeTimestamp = '2026-12-19T13:45:22.271132';
 const coursesData = [
     {
         "library_id": "16",
@@ -658,7 +658,7 @@ const coursesData = [
     {
         "library_id": "37",
         "library_name": "Biblioteca Montbau-Albert Pérez Baró",
-        "courses_found": 5,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura de novel·la negra",
@@ -675,17 +675,13 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Llegim \"Joc de silenci\", amb Gil Pratosobrerroca.",
                 "date": "Dimarts 13 d'abril (18:30-20:00 h)"
-            },
-            {
-                "title": "EstàsOn - Descobrim la taula periòdica (9 a 12 anys)",
-                "date": "Divendres 18 de desembre (17:30-19:30 h)"
             }
         ]
     },
     {
         "library_id": "43",
         "library_name": "Biblioteca Montserrat Abelló",
-        "courses_found": 8,
+        "courses_found": 6,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -704,27 +700,19 @@ const coursesData = [
                 "date": "Dimarts 27 d'octubre (19:00-20:00 h) | Dimarts 24 de novembre (19:00-20:00 h) | Dimarts 26 de gener (19:00-20:00 h) | Dimarts 23 de febrer (19:00-20:00 h) | Dimarts 30 de març (19:00-20:00 h) | Dimarts 27 d'abril (19:00-20:00 h) | Dimarts 25 de maig (19:00-20:00 h)"
             },
             {
-                "title": "Jugar amb la ciència ficció. Sessió 3: el joc CloudAge (+10 anys)",
-                "date": "Divendres 18 de desembre (17:30-19:30 h)"
-            },
-            {
                 "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
                 "date": "Dilluns 4 de gener (11:00-13:00 h)"
             },
             {
                 "title": "Club de lectura puntual. Dames de la ciència ficció (segona edició)",
                 "date": "Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 22 de febrer (18:30-20:00 h) | Dilluns 8 de març (18:30-20:00 h) | Dilluns 26 d'abril (18:30-20:00 h)"
-            },
-            {
-                "title": "Jugar amb la ciència ficció. Sessió 3: el joc CloudAge (+10 anys)",
-                "date": "Divendres 18 de desembre (17:30-19:30 h)"
             }
         ]
     },
     {
         "library_id": "18",
         "library_name": "Biblioteca Nou Barris - Aurora Díaz Plaja",
-        "courses_found": 11,
+        "courses_found": 10,
         "courses": [
             {
                 "title": "Club de lectura de llengua catalana (nivell mitjà)",
@@ -753,10 +741,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de llengua catalana (nivell superior)",
                 "date": "Dilluns 5 d'octubre (18:30-19:30 h) | Dilluns 9 de novembre (18:30-19:30 h) | Dilluns 11 de gener (18:30-19:30 h) | Dilluns 8 de febrer (18:30-19:30 h) | Dilluns 8 de març (18:30-19:30 h) | Dilluns 12 d'abril (18:30-19:30 h) | Dilluns 10 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Lletra Petita  Tallers de Descoberta - Fem un guarniment nadalenc (4 a 9 anys)",
-                "date": "Divendres 18 de desembre (17:30-19:00 h)"
             },
             {
                 "title": "EstàsOn. La postal que fa llum! (6 a 8 anys)",
@@ -976,12 +960,7 @@ const coursesData = [
     {
         "library_id": "48",
         "library_name": "Cibernàrium Nou Barris",
-        "courses_found": 1,
-        "courses": [
-            {
-                "title": "EstàsOn - Simetria i reflexió, experimentem amb miralls! (9 a 12 anys)",
-                "date": "Divendres 18 de desembre (17:00-19:00 h)"
-            }
-        ]
+        "courses_found": 0,
+        "courses": []
     }
 ];
