@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-19T13:45:22.271132';
+const scrapeTimestamp = '2026-12-20T13:58:43.639314';
 const coursesData = [
     {
         "library_id": "16",
@@ -78,7 +78,7 @@ const coursesData = [
     {
         "library_id": "34",
         "library_name": "Biblioteca El Camp de l'Arpa - Caterina Albert",
-        "courses_found": 9,
+        "courses_found": 8,
         "courses": [
             {
                 "title": "Club de lectura de llengua anglesa",
@@ -99,10 +99,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de Còmic infantil (9-12 anys)",
                 "date": "Dilluns 19 d'octubre (17:30-18:30 h) | Dilluns 16 de novembre (17:30-18:30 h) | Dilluns 18 de gener (17:30-18:30 h) | Dilluns 15 de febrer (17:30-18:30 h) | Dilluns 15 de març (17:30-18:30 h) | Dilluns 19 d'abril (17:30-18:30 h) | Dilluns 17 de maig (17:30-18:30 h)"
-            },
-            {
-                "title": "EstàsOn - Desafiant la física (6 a 8 anys)",
-                "date": "Dissabte 19 de desembre (11:00-13:00 h)"
             },
             {
                 "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
