@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-20T13:58:43.639314';
+const scrapeTimestamp = '2026-12-21T17:26:30.081173';
 const coursesData = [
     {
         "library_id": "16",
@@ -786,7 +786,7 @@ const coursesData = [
             },
             {
                 "title": "Club de lectura puntual. Lera atòmica: els límits del possible",
-                "date": "Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 17 de març (18:30-20:00 h) | Dijous 15 d'abril (18:00-20:00 h)"
+                "date": "Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 24 de març (18:30-20:00 h) | Dijous 15 d'abril (18:30-20:00 h)"
             }
         ]
     },
