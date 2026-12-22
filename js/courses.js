@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-21T17:26:30.081173';
+const scrapeTimestamp = '2026-12-22T15:28:00.600460';
 const coursesData = [
     {
         "library_id": "16",
@@ -433,7 +433,7 @@ const coursesData = [
             },
             {
                 "title": "Club de lectura puntual. Tatreveixes amb Proust? (quarta part)",
-                "date": "Dijous 13 de maig (18:30-20:00 h) | Dijous 10 de juny (18:30-20:00 h) | Dijous 15 de juliol (18:30-20:00 h)"
+                "date": "Dijous 6 de maig (18:30-20:00 h) | Dijous 10 de juny (18:30-20:00 h) | Dijous 15 de juliol (18:30-20:00 h)"
             }
         ]
     },
@@ -528,15 +528,11 @@ const coursesData = [
     {
         "library_id": "5",
         "library_name": "Biblioteca La Sagrada Família-Josep M. Ainaud de L",
-        "courses_found": 6,
+        "courses_found": 5,
         "courses": [
             {
                 "title": "Club de lectura de còmic",
                 "date": "Dimecres 28 d'octubre (18:30-19:30 h) | Dimecres 25 de novembre (18:30-19:30 h) | Dimecres 27 de gener (18:30-19:30 h) | Dimecres 24 de febrer (18:30-19:30 h) | Dimecres 31 de març (18:30-19:30 h) | Dimecres 28 d'abril (18:30-19:30 h) | Dimecres 26 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Club de lectura puntual. Veus de dones de l'Ebre.",
-                "date": "Dimarts 20 d'octubre (18:30-20:00 h) | Dimarts 24 de novembre (18:30-20:00 h) | Dimarts 22 de desembre (18:30-20:00 h)"
             },
             {
                 "title": "Club de lectura general.",
