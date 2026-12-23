@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-22T15:28:00.600460';
+const scrapeTimestamp = '2026-12-23T15:24:12.756930';
 const coursesData = [
     {
         "library_id": "16",
@@ -101,16 +101,16 @@ const coursesData = [
                 "date": "Dilluns 19 d'octubre (17:30-18:30 h) | Dilluns 16 de novembre (17:30-18:30 h) | Dilluns 18 de gener (17:30-18:30 h) | Dilluns 15 de febrer (17:30-18:30 h) | Dilluns 15 de març (17:30-18:30 h) | Dilluns 19 d'abril (17:30-18:30 h) | Dilluns 17 de maig (17:30-18:30 h)"
             },
             {
-                "title": "FM Taller de dibuix kawaii (8 a 12 anys)",
-                "date": "Dimarts 22 de desembre (17:00-19:00 h)"
-            },
-            {
                 "title": "Visions de la Ciència. Un cervell ple de prejudicis: com desmuntar les nostres trampes mentals",
                 "date": "Dimecres 24 de febrer (18:30-20:00 h)"
             },
             {
                 "title": "FM Taller de reparació de roba",
                 "date": "Dissabte 9 de gener (10:30-12:00 h)"
+            },
+            {
+                "title": "FM Taller de reparació de roba",
+                "date": "Dissabte 30 de gener (10:30-12:00 h)"
             }
         ]
     },
@@ -432,7 +432,7 @@ const coursesData = [
                 "date": "Dimecres 21 d'octubre (18:30-20:00 h) | Dimecres 18 de novembre (18:30-20:00 h) | Dimecres 16 de desembre (18:30-20:00 h) | Dimecres 20 de gener (18:30-20:00 h) | Dimecres 17 de febrer (18:30-20:00 h) | Dimecres 17 de març (18:30-20:00 h) | Dimecres 21 d'abril (18:30-20:00 h) | Dimecres 19 de maig (18:30-20:00 h)"
             },
             {
-                "title": "Club de lectura puntual. Tatreveixes amb Proust? (quarta part)",
+                "title": "Club de lectura puntual. Tatreveixes amb Proust? (Quarta part)",
                 "date": "Dijous 6 de maig (18:30-20:00 h) | Dijous 10 de juny (18:30-20:00 h) | Dijous 15 de juliol (18:30-20:00 h)"
             }
         ]
