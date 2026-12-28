@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-27T14:58:54.607191';
+const scrapeTimestamp = '2026-12-28T18:22:32.843743';
 const coursesData = [
     {
         "library_id": "16",
@@ -528,7 +528,7 @@ const coursesData = [
     {
         "library_id": "5",
         "library_name": "Biblioteca La Sagrada Família-Josep M. Ainaud de L",
-        "courses_found": 5,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura de còmic",
@@ -545,10 +545,6 @@ const coursesData = [
             {
                 "title": "Club de lectura de ciència",
                 "date": "Dimecres 21 d'octubre (18:30-19:30 h) | Dimecres 18 de novembre (18:30-19:30 h) | Dimecres 20 de gener (18:30-19:30 h) | Dimecres 17 de febrer (18:30-19:30 h) | Dimecres 17 de març (18:30-19:30 h) | Dimecres 21 d'abril (18:30-19:30 h) | Dimecres 19 de maig (18:30-19:30 h)"
-            },
-            {
-                "title": "Visions de la Ciència. L'art d'avançar: plasticitat cerebral i feedback constructiu",
-                "date": "Dimarts 9 de març (18:30-20:00 h)"
             }
         ]
     },
@@ -865,7 +861,7 @@ const coursesData = [
     {
         "library_id": "32",
         "library_name": "Biblioteca Vilapicina i la Torre Llobeta",
-        "courses_found": 3,
+        "courses_found": 4,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -878,6 +874,10 @@ const coursesData = [
             {
                 "title": "Atreveix-te amb els llibres (8 a 10 anys)",
                 "date": "Dimarts 13 d'octubre (17:30-18:30 h) | Dimarts 17 de novembre (17:30-18:30 h) | Dimarts 15 de desembre (17:30-18:30 h) | Dimarts 12 de gener (17:30-18:30 h) | Dimarts 9 de febrer (17:30-18:30 h) | Dimarts 16 de març (17:30-18:30 h) | Dimarts 13 d'abril (17:30-18:30 h) | Dimarts 18 de maig (17:30-18:30 h)"
+            },
+            {
+                "title": "Visions de la Ciència. L'art d'avançar: plasticitat cerebral i feedback constructiu",
+                "date": "Dimarts 9 de març (18:30-20:00 h)"
             }
         ]
     },
