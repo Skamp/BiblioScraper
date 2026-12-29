@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2026-12-28T18:22:32.843743';
+const scrapeTimestamp = '2026-12-29T16:07:14.240183';
 const coursesData = [
     {
         "library_id": "16",
@@ -669,7 +669,7 @@ const coursesData = [
     {
         "library_id": "43",
         "library_name": "Biblioteca Montserrat Abelló",
-        "courses_found": 6,
+        "courses_found": 7,
         "courses": [
             {
                 "title": "Club de lectura general.",
@@ -694,6 +694,10 @@ const coursesData = [
             {
                 "title": "Club de lectura puntual. Dames de la ciència ficció (segona edició)",
                 "date": "Dilluns 8 de febrer (18:30-20:00 h) | Dilluns 22 de febrer (18:30-20:00 h) | Dilluns 8 de març (18:30-20:00 h) | Dilluns 26 d'abril (18:30-20:00 h)"
+            },
+            {
+                "title": "Lletra petita. Sac de rondalles - I diu així",
+                "date": "Dijous 4 de febrer (17:30-18:30 h)"
             }
         ]
     },
