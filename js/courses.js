@@ -1,4 +1,4 @@
-const scrapeTimestamp = '2027-01-01T16:15:51.875026';
+const scrapeTimestamp = '2027-01-02T14:59:04.361451';
 const coursesData = [
     {
         "library_id": "16",
